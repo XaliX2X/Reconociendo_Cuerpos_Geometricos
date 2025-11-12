@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-node-20251111233640768QKL">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v3.0.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clasificación de Cuerpos Geométricos | Explorando los Cuerpos Geométricos</title>
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"> </script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/default.js"> </script><link rel="stylesheet" href="../theme/content.css">
+</head>
+<body class="exe-export exe-web-site" lang="es">
+<script>document.body.className+=" js"</script><div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav"> <ul> <li class="current-page-parent"> <a href="../index.html" class="main-node daddy">Explorando los Cuerpos Geométricos</a><ul> <li> <a href="../html/objetivo-de-aprendizaje.html" class="no-ch">Objetivo de Aprendizaje</a>
+</li>
+<li> <a href="../html/que-son-los-cuerpos-geometricos.html" class="no-ch">¿Qué son los Cuerpos Geométricos?</a>
+</li>
+<li class="active"> <a href="../html/clasificacion-de-cuerpos-geometricos.html" class="active no-ch">Clasificación de Cuerpos Geométricos</a>
+</li>
+<li> <a href="../html/elementos-y-propiedades.html" class="no-ch">Elementos y Propiedades</a>
+</li>
+<li> <a href="../html/creditos.html" class="daddy">Créditos</a><ul class="other-section"> <li> <a href="../html/descargar-fichero.html" class="no-ch">Descargar Fichero </a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></nav><main id="20251111233640768QKL" class="page"> <header id="header-20251111233640768QKL" class="page-header"> <h1 class="package-title">Explorando los Cuerpos Geométricos</h1>
+<h2 class="page-title">Clasificación de Cuerpos Geométricos</h2></header><div id="page-content-20251111233640768QKL" class="page-content"> <article id="20251111233813642I69" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="2025111123381364024L" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><br></p>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .contenido-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-principal {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitulo {
+            text-align: center;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        
+        .introduccion {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 6px solid #667eea;
+        }
+        
+        .introduccion p {
+            color: #2c3e50;
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .clasificacion-titulo {
+            text-align: center;
+            font-size: 2em;
+            color: #34495e;
+            margin: 50px 0 30px;
+            position: relative;
+        }
+        
+        .clasificacion-titulo::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+        
+        .categoria-poliedros {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 3px solid #ff9a76;
+        }
+        
+        .categoria-redondos {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 3px solid #7ec8e3;
+        }
+        
+        .categoria-titulo {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .categoria-descripcion {
+            color: #34495e;
+            font-size: 1.05em;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+        
+        .cuerpos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .cuerpo-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        
+        .cuerpo-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cuerpo-icono {
+            font-size: 4em;
+            margin: 15px 0;
+            animation: flotar 3s ease-in-out infinite;
+        }
+        
+        @keyframes flotar {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .cuerpo-card:nth-child(1) .cuerpo-icono { animation-delay: 0s; }
+        .cuerpo-card:nth-child(2) .cuerpo-icono { animation-delay: 0.5s; }
+        .cuerpo-card:nth-child(3) .cuerpo-icono { animation-delay: 1s; }
+        .cuerpo-card:nth-child(4) .cuerpo-icono { animation-delay: 1.5s; }
+        
+        .cuerpo-nombre {
+            font-size: 1.4em;
+            color: #2c3e50;
+            font-weight: bold;
+            margin: 15px 0 10px;
+        }
+        
+        .cuerpo-caracteristicas {
+            color: #555;
+            font-size: 0.95em;
+            line-height: 1.6;
+            text-align: left;
+        }
+        
+        .cuerpo-caracteristicas li {
+            margin: 8px 0;
+        }
+        
+        .dato-importante {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .dato-importante h3 {
+            color: #856404;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+        
+        .dato-importante p {
+            color: #533f03;
+            line-height: 1.8;
+        }
+        
+        .diferencia-clave {
+            background: #e8f5e9;
+            border: 2px solid #4caf50;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        
+        .diferencia-clave h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .diferencia-tabla {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .diferencia-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .diferencia-item h4 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .diferencia-item ul {
+            padding-left: 20px;
+        }
+        
+        .diferencia-item li {
+            color: #1b5e20;
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+        
+        @media (max-width: 768px) {
+            .contenido-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-principal {
+                font-size: 2em;
+            }
+            
+            .cuerpos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .diferencia-tabla {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<div class="contenido-container">
+<h1 class="titulo-principal">📊 Clasificación de Cuerpos Geométricos</h1>
+<p class="subtitulo">Conociendo las dos grandes familias</p>
+<div class="introduccion">
+<p>Los cuerpos geométricos se pueden clasificar en dos grandes grupos según la forma de sus superficies. Esta clasificación nos ayuda a entender mejor sus propiedades y a reconocerlos con mayor facilidad en nuestro entorno.</p>
+</div>
+<h2 class="clasificacion-titulo">🔷 Los Dos Grupos Principales</h2>
+<div class="categoria-poliedros">
+<h3 class="categoria-titulo">📦 1. POLIEDROS</h3>
+<p class="categoria-descripcion">Los poliedros son cuerpos geométricos cuyas caras son todas polígonos planos (figuras geométricas cerradas). No tienen superficies curvas. Sus caras se unen formando aristas y vértices. Imagina cajas, dados o pirámides.</p>
+<div class="cuerpos-grid">
+<div class="cuerpo-card">
+<div class="cuerpo-icono">🧊</div>
+<div class="cuerpo-nombre">Cubo</div>
+<ul class="cuerpo-caracteristicas">
+<li><strong>6 caras</strong> cuadradas iguales</li>
+<li><strong>12 aristas</strong> del mismo tamaño</li>
+<li><strong>8 vértices</strong></li>
+<li>Ejemplo: dado, caja cuadrada</li>
+</ul>
+</div>
+<div class="cuerpo-card">
+<div class="cuerpo-icono">📦</div>
+<div class="cuerpo-nombre">Prisma Rectangular</div>
+<ul class="cuerpo-caracteristicas">
+<li><strong>6 caras</strong> rectangulares</li>
+<li><strong>12 aristas</strong></li>
+<li><strong>8 vértices</strong></li>
+<li>Ejemplo: caja de zapatos, libro</li>
+</ul>
+</div>
+<div class="cuerpo-card">
+<div class="cuerpo-icono">🔺</div>
+<div class="cuerpo-nombre">Pirámide Base Cuadrada</div>
+<ul class="cuerpo-caracteristicas">
+<li><strong>5 caras</strong> (1 cuadrada + 4 triangulares)</li>
+<li><strong>8 aristas</strong></li>
+<li><strong>5 vértices</strong></li>
+<li>Ejemplo: pirámides de Egipto</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="categoria-redondos">
+<h3 class="categoria-titulo">⚪ 2. CUERPOS REDONDOS</h3>
+<p class="categoria-descripcion">Los cuerpos redondos tienen al menos una superficie curva. No están formados completamente por caras planas. Son más suaves al tacto y pueden rodar fácilmente. Piensa en pelotas, latas o conos de helado.</p>
+<div class="cuerpos-grid">
+<div class="cuerpo-card">
+<div class="cuerpo-icono">⚪</div>
+<div class="cuerpo-nombre">Esfera</div>
+<ul class="cuerpo-caracteristicas">
+<li>Superficie completamente <strong>curva</strong></li>
+<li>Todos los puntos están a la <strong>misma distancia</strong> del centro</li>
+<li><strong>No tiene</strong> caras, aristas ni vértices</li>
+<li>Ejemplo: pelota, planeta Tierra</li>
+</ul>
+</div>
+<div class="cuerpo-card">
+<div class="cuerpo-icono">🥫</div>
+<div class="cuerpo-nombre">Cilindro</div>
+<ul class="cuerpo-caracteristicas">
+<li><strong>2 bases</strong> circulares paralelas</li>
+<li><strong>1 superficie</strong> lateral curva</li>
+<li><strong>2 aristas</strong> circulares</li>
+<li>Ejemplo: lata, tubo, vaso</li>
+</ul>
+</div>
+<div class="cuerpo-card">
+<div class="cuerpo-icono">🍦</div>
+<div class="cuerpo-nombre">Cono</div>
+<ul class="cuerpo-caracteristicas">
+<li><strong>1 base</strong> circular</li>
+<li><strong>1 superficie</strong> lateral curva</li>
+<li><strong>1 vértice</strong> en la punta</li>
+<li>Ejemplo: cono de helado, gorro de fiesta</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="diferencia-clave">
+<h3>🔍 Diferencia Principal</h3>
+<div class="diferencia-tabla">
+<div class="diferencia-item">
+<h4>POLIEDROS</h4>
+<ul>
+<li>Todas sus caras son planas</li>
+<li>Tienen vértices y aristas rectas</li>
+<li>No pueden rodar fácilmente</li>
+<li>Superficies formadas por polígonos</li>
+</ul>
+</div>
+<div class="diferencia-item">
+<h4>CUERPOS REDONDOS</h4>
+<ul>
+<li>Tienen al menos una superficie curva</li>
+<li>Pueden no tener vértices</li>
+<li>Pueden rodar con facilidad</li>
+<li>Superficies curvas y suaves</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="dato-importante">
+<h3>💡 Dato Interesante</h3>
+<p>El cilindro y el cono son llamados "cuerpos de revolución" porque se pueden formar haciendo girar una figura plana alrededor de un eje. ¿Sabías que una lata de refresco tiene forma de cilindro perfecto? ¡Los cuerpos geométricos están diseñados para ser funcionales!</p>
+</div>
+</div><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article>
+</div></main><div class="nav-buttons"> <a href="../html/que-son-los-cuerpos-geometricos.html" title="Anterior" class="nav-button nav-button-left"> <span>Anterior</span></a><a href="../html/elementos-y-propiedades.html" title="Siguiente" class="nav-button nav-button-right"> <span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense"> <p> <span class="license-label">Licencia: </span><span class="license">free software license GPL</span></p>
+</div>
+</div></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,2194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ode><userPreferences><userPreference><key>theme</key><value>nova</value></userPreference></userPreferences><odeResources><odeResource><key>odeVersionId</key><value>20251112075202QNATDG</value></odeResource><odeResource><key>odeId</key><value>20251111204753OTYMDD</value></odeResource><odeResource><key>odeVersionName</key><value>0</value></odeResource><odeResource><key>isDownload</key><value>true</value></odeResource></odeResources><odeProperties><odeProperty><key>pp_title</key><value>Explorando los Cuerpos Geométricos</value></odeProperty><odeProperty><key>pp_lang</key><value>es</value></odeProperty><odeProperty><key>pp_author</key><value>Ronaldo Lenin Piedra Vega</value></odeProperty><odeProperty><key>license</key><value>free software license GPL</value></odeProperty><odeProperty><key>pp_description</key><value>Recurso educativo interactivo diseñado para que los estudiantes reconozcan, identifiquen y diferencien los cuerpos geométricos tridimensionales presentes en su entorno cotidiano. A través de actividades lúdicas y visuales, los estudiantes aprenderán las características, elementos y propiedades de cilindros, esferas, conos, cubos, pirámides y prismas, desarrollando el pensamiento espacial y las habilidades de observación geométrica de manera divertida y significativa.</value></odeProperty><odeProperty><key>exportSource</key><value>true</value></odeProperty><odeProperty><key>pp_addExeLink</key><value>false</value></odeProperty><odeProperty><key>pp_exportElp</key><value>false</value></odeProperty><odeProperty><key>pp_addPagination</key><value>false</value></odeProperty><odeProperty><key>pp_addSearchBox</key><value>false</value></odeProperty><odeProperty><key>pp_addAccessibilityToolbar</key><value>false</value></odeProperty><odeProperty><key>pp_extraHeadContent</key><value/></odeProperty><odeProperty><key>footer</key><value/></odeProperty></odeProperties><odeNavStructures><odeNavStructure><odePageId>20251112075203AWLOCP</odePageId><odeParentPageId/><pageName>Explorando los Cuerpos Geométricos</pageName><odeNavStructureOrder>1</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>Explorando los Cuerpos Geométricos</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Explorando los Cuerpos Geométricos</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203AWLOCP</odePageId><odeBlockId>20251112075203XHGRVN</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203AWLOCP</odePageId><odeBlockId>20251112075203XHGRVN</odeBlockId><odeIdeviceId>20251111154822538BJ8</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .portada-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            width: 100%;
+            padding: 50px 40px;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .logo-container {
+            margin-bottom: 30px;
+        }
+        
+        .logo-container img {
+            max-width: 500px;
+            width: 100%;
+            height: auto;
+            animation: slideDown 1s ease-out;
+        }
+        
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .institucion {
+            color: #2c3e50;
+            font-size: 1.1em;
+            font-weight: 600;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .carrera {
+            color: #34495e;
+            font-size: 1em;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+        
+        .titulo-recurso {
+            font-size: 2em;
+            color: #667eea;
+            margin: 30px 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .tema {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin: 20px 0;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .dirigido {
+            font-size: 1.2em;
+            color: #555;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .iconos-geometricos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .icono {
+            font-size: 3em;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .icono:nth-child(1) { animation-delay: 0s; }
+        .icono:nth-child(2) { animation-delay: 0.5s; }
+        .icono:nth-child(3) { animation-delay: 1s; }
+        .icono:nth-child(4) { animation-delay: 1.5s; }
+        .icono:nth-child(5) { animation-delay: 2s; }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        .btn-comenzar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 40px;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn-comenzar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+        }
+        
+        .autor {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        @media (max-width: 768px) {
+            .portada-container {
+                padding: 30px 20px;
+            }
+            
+            .tema {
+                font-size: 1.8em;
+            }
+            
+            .titulo-recurso {
+                font-size: 1.5em;
+            }
+            
+            .logo-container img {
+                max-width: 300px;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="portada-container"&gt;
+&lt;div class="logo-container"&gt;&lt;img src="{{context_path}}/20251111154822538BJ8/logo_unl.png" alt="Logo Universidad Nacional de Loja" title="Universidad Nacional de Loja"&gt;&lt;/div&gt;
+&lt;div class="institucion"&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/div&gt;
+&lt;div class="carrera"&gt;Carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;br&gt;Quinto Ciclo&lt;/div&gt;
+&lt;div class="titulo-recurso"&gt;📘 Recurso Educativo Interactivo&lt;/div&gt;
+&lt;div class="tema"&gt;Explorando los Cuerpos Geométricos&lt;/div&gt;
+&lt;div class="iconos-geometricos"&gt;
+&lt;div class="icono"&gt;🔷&lt;/div&gt;
+&lt;div class="icono"&gt;🔺&lt;/div&gt;
+&lt;div class="icono"&gt;⚪&lt;/div&gt;
+&lt;div class="icono"&gt;🔶&lt;/div&gt;
+&lt;div class="icono"&gt;🟦&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="dirigido"&gt;&lt;strong&gt;Dirigido a:&lt;/strong&gt; Estudiantes de Décimo Año de EGB (13-15 años)&lt;/div&gt;
+&lt;button class="btn-comenzar" id="link_0"&gt; &lt;a href="exe-node:20251112075203MGIMGN"&gt;🚀 ¡Comenzar Aventura!&lt;/a&gt;&lt;/button&gt;
+&lt;div class="autor"&gt;Universidad Nacional de Loja - 2025&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111154822538BJ8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            min-height: 100vh;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 20px;\n        }\n        \n        .portada-container {\n            background: white;\n            border-radius: 20px;\n            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);\n            max-width: 900px;\n            width: 100%;\n            padding: 50px 40px;\n            text-align: center;\n            animation: fadeIn 1s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(30px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .logo-container {\n            margin-bottom: 30px;\n        }\n        \n        .logo-container img {\n            max-width: 500px;\n            width: 100%;\n            height: auto;\n            animation: slideDown 1s ease-out;\n        }\n        \n        @keyframes slideDown {\n            from {\n                opacity: 0;\n                transform: translateY(-50px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .institucion {\n            color: #2c3e50;\n            font-size: 1.1em;\n            font-weight: 600;\n            margin-bottom: 10px;\n            line-height: 1.6;\n        }\n        \n        .carrera {\n            color: #34495e;\n            font-size: 1em;\n            margin-bottom: 30px;\n            font-weight: 500;\n        }\n        \n        .titulo-recurso {\n            font-size: 2em;\n            color: #667eea;\n            margin: 30px 0 20px;\n            font-weight: bold;\n            text-transform: uppercase;\n            letter-spacing: 2px;\n            animation: pulse 2s infinite;\n        }\n        \n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.05);\n            }\n        }\n        \n        .tema {\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin: 20px 0;\n            font-weight: bold;\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-clip: text;\n        }\n        \n        .dirigido {\n            font-size: 1.2em;\n            color: #555;\n            margin: 20px 0;\n            padding: 15px;\n            background: #f8f9fa;\n            border-radius: 10px;\n            border-left: 5px solid #667eea;\n        }\n        \n        .iconos-geometricos {\n            display: flex;\n            justify-content: center;\n            gap: 20px;\n            margin: 40px 0;\n            flex-wrap: wrap;\n        }\n        \n        .icono {\n            font-size: 3em;\n            animation: float 3s ease-in-out infinite;\n        }\n        \n        .icono:nth-child(1) { animation-delay: 0s; }\n        .icono:nth-child(2) { animation-delay: 0.5s; }\n        .icono:nth-child(3) { animation-delay: 1s; }\n        .icono:nth-child(4) { animation-delay: 1.5s; }\n        .icono:nth-child(5) { animation-delay: 2s; }\n        \n        @keyframes float {\n            0%, 100% {\n                transform: translateY(0px);\n            }\n            50% {\n                transform: translateY(-20px);\n            }\n        }\n        \n        .btn-comenzar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            border: none;\n            padding: 15px 40px;\n            font-size: 1.2em;\n            border-radius: 50px;\n            cursor: pointer;\n            margin-top: 40px;\n            font-weight: bold;\n            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);\n            transition: all 0.3s ease;\n            text-transform: uppercase;\n            letter-spacing: 1px;\n        }\n        \n        .btn-comenzar:hover {\n            transform: translateY(-3px);\n            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);\n        }\n        \n        .autor {\n            margin-top: 40px;\n            font-size: 0.9em;\n            color: #7f8c8d;\n            font-style: italic;\n        }\n        \n        @media (max-width: 768px) {\n            .portada-container {\n                padding: 30px 20px;\n            }\n            \n            .tema {\n                font-size: 1.8em;\n            }\n            \n            .titulo-recurso {\n                font-size: 1.5em;\n            }\n            \n            .logo-container img {\n                max-width: 300px;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"portada-container\"&gt;\n&lt;div class=\"logo-container\"&gt;&lt;img src=\"{{context_path}}/20251111154822538BJ8/logo_unl.png\" alt=\"Logo Universidad Nacional de Loja\" title=\"Universidad Nacional de Loja\" /&gt;&lt;/div&gt;\n&lt;div class=\"institucion\"&gt;Facultad de la Educación, el Arte y la Comunicación&lt;/div&gt;\n&lt;div class=\"carrera\"&gt;Carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;br /&gt;Quinto Ciclo&lt;/div&gt;\n&lt;div class=\"titulo-recurso\"&gt;📘 Recurso Educativo Interactivo&lt;/div&gt;\n&lt;div class=\"tema\"&gt;Explorando los Cuerpos Geométricos&lt;/div&gt;\n&lt;div class=\"iconos-geometricos\"&gt;\n&lt;div class=\"icono\"&gt;🔷&lt;/div&gt;\n&lt;div class=\"icono\"&gt;🔺&lt;/div&gt;\n&lt;div class=\"icono\"&gt;⚪&lt;/div&gt;\n&lt;div class=\"icono\"&gt;🔶&lt;/div&gt;\n&lt;div class=\"icono\"&gt;🟦&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"dirigido\"&gt;&lt;strong&gt;Dirigido a:&lt;/strong&gt; Estudiantes de Décimo Año de EGB (13-15 años)&lt;/div&gt;\n&lt;button class=\"btn-comenzar\" id=\"link_0\"&gt; &lt;a href=\"exe-node:20251112075203MGIMGN\"&gt;🚀 ¡Comenzar Aventura!&lt;/a&gt;&lt;/button&gt;\n&lt;div class=\"autor\"&gt;Universidad Nacional de Loja - 2025&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203MGIMGN</odePageId><odeParentPageId>20251112075203AWLOCP</odeParentPageId><pageName>Objetivo de Aprendizaje</pageName><odeNavStructureOrder>1</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Objetivo de Aprendizaje</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203MGIMGN</odePageId><odeBlockId>20251112075203RYSQMW</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203MGIMGN</odePageId><odeBlockId>20251112075203RYSQMW</odeBlockId><odeIdeviceId>20251111233257149OU8</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .objetivo-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-pagina {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .titulo-pagina::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+        
+        .icono-objetivo {
+            text-align: center;
+            font-size: 5em;
+            margin: 30px 0;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+        
+        .destreza-box {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 6px solid #667eea;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        .destreza-codigo {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            display: inline-block;
+            background: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+        }
+        
+        .destreza-texto {
+            color: #2c3e50;
+            font-size: 1.15em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .meta-aprendizaje {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .meta-aprendizaje h3 {
+            color: #856404;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .meta-aprendizaje p {
+            color: #533f03;
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+        
+        .decoracion-geometrica {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .forma {
+            width: 80px;
+            height: 80px;
+            animation: rotate 4s linear infinite;
+        }
+        
+        .forma:nth-child(1) { animation-delay: 0s; }
+        .forma:nth-child(2) { animation-delay: 1s; }
+        .forma:nth-child(3) { animation-delay: 2s; }
+        .forma:nth-child(4) { animation-delay: 3s; }
+        
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .cuadrado {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 10px;
+        }
+        
+        .circulo {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            border-radius: 50%;
+        }
+        
+        .triangulo {
+            width: 0;
+            height: 0;
+            border-left: 40px solid transparent;
+            border-right: 40px solid transparent;
+            border-bottom: 80px solid #4facfe;
+        }
+        
+        .rombo {
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+            transform: rotate(45deg);
+        }
+        
+        @media (max-width: 768px) {
+            .objetivo-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-pagina {
+                font-size: 2em;
+            }
+            
+            .destreza-texto {
+                font-size: 1em;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="objetivo-container"&gt;
+&lt;h1 class="titulo-pagina"&gt;🎯 Objetivo de Aprendizaje&lt;/h1&gt;
+&lt;div class="icono-objetivo"&gt;🎓&lt;/div&gt;
+&lt;div class="destreza-box"&gt;
+&lt;div class="destreza-codigo"&gt;M.2.2.1.&lt;/div&gt;
+&lt;div class="destreza-texto"&gt;Reconocer y diferenciar los elementos y propiedades de cilindros, esferas, conos, cubos, pirámides de base cuadrada y prismas rectangulares en objetos del entorno y/o modelos geométricos.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="meta-aprendizaje"&gt;
+&lt;h3&gt;💡 ¿Qué aprenderás?&lt;/h3&gt;
+&lt;p&gt;Al finalizar este recurso, serás capaz de identificar y distinguir diferentes cuerpos geométricos que te rodean en la vida cotidiana. Conocerás sus características principales, sus elementos (caras, vértices, aristas) y podrás reconocerlos tanto en objetos reales como en representaciones gráficas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="decoracion-geometrica"&gt;
+&lt;div class="forma cuadrado"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma circulo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma triangulo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma rombo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111233257149OU8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);\n            min-height: 100vh;\n            padding: 40px 20px;\n        }\n        \n        .objetivo-container {\n            max-width: 900px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 20px;\n            padding: 50px;\n            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);\n            animation: fadeIn 1s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .titulo-pagina {\n            text-align: center;\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin-bottom: 40px;\n            position: relative;\n            padding-bottom: 20px;\n        }\n        \n        .titulo-pagina::after {\n            content: '';\n            position: absolute;\n            bottom: 0;\n            left: 50%;\n            transform: translateX(-50%);\n            width: 100px;\n            height: 4px;\n            background: linear-gradient(90deg, #667eea, #764ba2);\n            border-radius: 2px;\n        }\n        \n        .icono-objetivo {\n            text-align: center;\n            font-size: 5em;\n            margin: 30px 0;\n            animation: bounce 2s infinite;\n        }\n        \n        @keyframes bounce {\n            0%, 100% {\n                transform: translateY(0);\n            }\n            50% {\n                transform: translateY(-15px);\n            }\n        }\n        \n        .destreza-box {\n            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);\n            padding: 30px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border-left: 6px solid #667eea;\n            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);\n        }\n        \n        .destreza-codigo {\n            font-weight: bold;\n            color: #667eea;\n            font-size: 1.3em;\n            margin-bottom: 15px;\n            display: inline-block;\n            background: white;\n            padding: 8px 20px;\n            border-radius: 25px;\n        }\n        \n        .destreza-texto {\n            color: #2c3e50;\n            font-size: 1.15em;\n            line-height: 1.8;\n            text-align: justify;\n        }\n        \n        .meta-aprendizaje {\n            background: #fff3cd;\n            border-left: 6px solid #ffc107;\n            padding: 25px;\n            border-radius: 10px;\n            margin: 30px 0;\n        }\n        \n        .meta-aprendizaje h3 {\n            color: #856404;\n            margin-bottom: 15px;\n            font-size: 1.3em;\n        }\n        \n        .meta-aprendizaje p {\n            color: #533f03;\n            line-height: 1.8;\n            font-size: 1.05em;\n        }\n        \n        .decoracion-geometrica {\n            display: flex;\n            justify-content: space-around;\n            margin: 40px 0;\n            flex-wrap: wrap;\n            gap: 20px;\n        }\n        \n        .forma {\n            width: 80px;\n            height: 80px;\n            animation: rotate 4s linear infinite;\n        }\n        \n        .forma:nth-child(1) { animation-delay: 0s; }\n        .forma:nth-child(2) { animation-delay: 1s; }\n        .forma:nth-child(3) { animation-delay: 2s; }\n        .forma:nth-child(4) { animation-delay: 3s; }\n        \n        @keyframes rotate {\n            0% {\n                transform: rotate(0deg);\n            }\n            100% {\n                transform: rotate(360deg);\n            }\n        }\n        \n        .cuadrado {\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            border-radius: 10px;\n        }\n        \n        .circulo {\n            background: linear-gradient(135deg, #f093fb, #f5576c);\n            border-radius: 50%;\n        }\n        \n        .triangulo {\n            width: 0;\n            height: 0;\n            border-left: 40px solid transparent;\n            border-right: 40px solid transparent;\n            border-bottom: 80px solid #4facfe;\n        }\n        \n        .rombo {\n            background: linear-gradient(135deg, #43e97b, #38f9d7);\n            transform: rotate(45deg);\n        }\n        \n        @media (max-width: 768px) {\n            .objetivo-container {\n                padding: 30px 20px;\n            }\n            \n            .titulo-pagina {\n                font-size: 2em;\n            }\n            \n            .destreza-texto {\n                font-size: 1em;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"objetivo-container\"&gt;\n&lt;h1 class=\"titulo-pagina\"&gt;🎯 Objetivo de Aprendizaje&lt;/h1&gt;\n&lt;div class=\"icono-objetivo\"&gt;🎓&lt;/div&gt;\n&lt;div class=\"destreza-box\"&gt;\n&lt;div class=\"destreza-codigo\"&gt;M.2.2.1.&lt;/div&gt;\n&lt;div class=\"destreza-texto\"&gt;Reconocer y diferenciar los elementos y propiedades de cilindros, esferas, conos, cubos, pirámides de base cuadrada y prismas rectangulares en objetos del entorno y/o modelos geométricos.&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"meta-aprendizaje\"&gt;\n&lt;h3&gt;💡 ¿Qué aprenderás?&lt;/h3&gt;\n&lt;p&gt;Al finalizar este recurso, serás capaz de identificar y distinguir diferentes cuerpos geométricos que te rodean en la vida cotidiana. Conocerás sus características principales, sus elementos (caras, vértices, aristas) y podrás reconocerlos tanto en objetos reales como en representaciones gráficas.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"decoracion-geometrica\"&gt;\n&lt;div class=\"forma cuadrado\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma circulo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma triangulo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma rombo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203UUCEHY</odePageId><odeParentPageId>20251112075203AWLOCP</odeParentPageId><pageName>¿Qué son los Cuerpos Geométricos?</pageName><odeNavStructureOrder>2</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>¿Qué son los Cuerpos Geométricos?</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>¿Qué son los Cuerpos Geométricos?</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203UUCEHY</odePageId><odeBlockId>20251112075203CASCJE</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203UUCEHY</odePageId><odeBlockId>20251112075203CASCJE</odeBlockId><odeIdeviceId>20251111233558019VMO</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .contenido-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-principal {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitulo {
+            text-align: center;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        
+        .intro-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 6px solid #f093fb;
+        }
+        
+        .intro-box p {
+            color: #2c3e50;
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .concepto-importante {
+            background: #e8f5e9;
+            border: 2px solid #4caf50;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .concepto-importante h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .concepto-importante p {
+            color: #1b5e20;
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+        
+        .comparacion {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .tarjeta {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .tarjeta:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tarjeta-2d {
+            border-top: 5px solid #3498db;
+        }
+        
+        .tarjeta-3d {
+            border-top: 5px solid #e74c3c;
+        }
+        
+        .tarjeta h4 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .tarjeta-2d h4 {
+            color: #3498db;
+        }
+        
+        .tarjeta-3d h4 {
+            color: #e74c3c;
+        }
+        
+        .tarjeta .icono-grande {
+            text-align: center;
+            font-size: 4em;
+            margin: 20px 0;
+        }
+        
+        .tarjeta p {
+            color: #555;
+            line-height: 1.7;
+            text-align: justify;
+        }
+        
+        .tarjeta ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        .tarjeta li {
+            color: #555;
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+        
+        .ejemplo-visual {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .ejemplo-visual h3 {
+            color: #856404;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .ejemplo-visual p {
+            color: #533f03;
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+        
+        .ejemplos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .ejemplo-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .ejemplo-item .emoji {
+            font-size: 3em;
+            margin: 10px 0;
+        }
+        
+        .ejemplo-item p {
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+        
+        .nota-curiosa {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border: 2px dashed #ff6b6b;
+        }
+        
+        .nota-curiosa h4 {
+            color: #c0392b;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .nota-curiosa p {
+            color: #2c3e50;
+            line-height: 1.7;
+        }
+        
+        @media (max-width: 768px) {
+            .contenido-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-principal {
+                font-size: 2em;
+            }
+            
+            .comparacion {
+                grid-template-columns: 1fr;
+            }
+            
+            .ejemplos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="contenido-container"&gt;
+&lt;h1 class="titulo-principal"&gt;🔷 ¿Qué son los Cuerpos Geométricos?&lt;/h1&gt;
+&lt;p class="subtitulo"&gt;Descubriendo las formas en tres dimensiones&lt;/p&gt;
+&lt;div class="intro-box"&gt;
+&lt;p&gt;Los cuerpos geométricos son figuras tridimensionales que ocupan un lugar en el espacio. A diferencia de las figuras planas que solo tienen dos dimensiones (largo y ancho), los cuerpos geométricos tienen tres dimensiones: largo, ancho y alto. ¡Están por todas partes a nuestro alrededor!&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="concepto-importante"&gt;
+&lt;h3&gt;📐 Concepto Clave&lt;/h3&gt;
+&lt;p&gt;Un &lt;strong&gt;cuerpo geométrico&lt;/strong&gt; es una figura en tres dimensiones (3D) que tiene volumen y ocupa un espacio real. Mientras que una figura plana se puede dibujar en una hoja de papel, un cuerpo geométrico es un objeto que podemos sostener en nuestras manos.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="comparacion"&gt;
+&lt;div class="tarjeta tarjeta-2d"&gt;
+&lt;h4&gt;Figuras Planas (2D)&lt;/h4&gt;
+&lt;div class="icono-grande"&gt;⬜&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Características:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Solo tienen largo y ancho&lt;/li&gt;
+&lt;li&gt;Son planas, sin grosor&lt;/li&gt;
+&lt;li&gt;Ejemplos: círculo, cuadrado, triángulo&lt;/li&gt;
+&lt;li&gt;Se pueden dibujar en papel&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="tarjeta tarjeta-3d"&gt;
+&lt;h4&gt;Cuerpos Geométricos (3D)&lt;/h4&gt;
+&lt;div class="icono-grande"&gt;🧊&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Características:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tienen largo, ancho y alto&lt;/li&gt;
+&lt;li&gt;Ocupan espacio en el mundo real&lt;/li&gt;
+&lt;li&gt;Ejemplos: esfera, cubo, cilindro&lt;/li&gt;
+&lt;li&gt;Tienen volumen y se pueden tocar&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-visual"&gt;
+&lt;h3&gt;👀 Ejemplos en tu Entorno&lt;/h3&gt;
+&lt;p&gt;Los cuerpos geométricos están presentes en muchos objetos de tu vida cotidiana. ¿Puedes identificarlos?&lt;/p&gt;
+&lt;div class="ejemplos-grid"&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;🎾&lt;/div&gt;
+&lt;p&gt;Pelota = Esfera&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;📦&lt;/div&gt;
+&lt;p&gt;Caja = Cubo/Prisma&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;🥫&lt;/div&gt;
+&lt;p&gt;Lata = Cilindro&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;🏔️&lt;/div&gt;
+&lt;p&gt;Montaña = Cono&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;🎪&lt;/div&gt;
+&lt;p&gt;Carpa = Pirámide&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="ejemplo-item"&gt;
+&lt;div class="emoji"&gt;📚&lt;/div&gt;
+&lt;p&gt;Libro = Prisma&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="nota-curiosa"&gt;
+&lt;h4&gt;💡 ¿Sabías que...?&lt;/h4&gt;
+&lt;p&gt;Los antiguos matemáticos griegos, especialmente Platón, estudiaron cinco cuerpos geométricos especiales llamados "sólidos platónicos". Estos son tan perfectos y simétricos que se encuentran en la naturaleza, desde cristales hasta virus. ¡Las matemáticas están en todas partes!&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251111233558019VMO","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);\n            min-height: 100vh;\n            padding: 40px 20px;\n        }\n        \n        .contenido-container {\n            max-width: 1000px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 20px;\n            padding: 50px;\n            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);\n            animation: fadeIn 0.8s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .titulo-principal {\n            text-align: center;\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin-bottom: 20px;\n            background: linear-gradient(135deg, #f093fb, #f5576c);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-clip: text;\n        }\n        \n        .subtitulo {\n            text-align: center;\n            font-size: 1.2em;\n            color: #7f8c8d;\n            margin-bottom: 40px;\n        }\n        \n        .intro-box {\n            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);\n            padding: 25px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border-left: 6px solid #f093fb;\n        }\n        \n        .intro-box p {\n            color: #2c3e50;\n            font-size: 1.1em;\n            line-height: 1.8;\n            text-align: justify;\n        }\n        \n        .concepto-importante {\n            background: #e8f5e9;\n            border: 2px solid #4caf50;\n            border-radius: 12px;\n            padding: 20px;\n            margin: 30px 0;\n        }\n        \n        .concepto-importante h3 {\n            color: #2e7d32;\n            margin-bottom: 15px;\n            font-size: 1.4em;\n            display: flex;\n            align-items: center;\n            gap: 10px;\n        }\n        \n        .concepto-importante p {\n            color: #1b5e20;\n            line-height: 1.8;\n            font-size: 1.05em;\n        }\n        \n        .comparacion {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 30px;\n            margin: 40px 0;\n        }\n        \n        .tarjeta {\n            background: white;\n            border-radius: 15px;\n            padding: 25px;\n            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);\n            transition: transform 0.3s ease, box-shadow 0.3s ease;\n        }\n        \n        .tarjeta:hover {\n            transform: translateY(-10px);\n            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);\n        }\n        \n        .tarjeta-2d {\n            border-top: 5px solid #3498db;\n        }\n        \n        .tarjeta-3d {\n            border-top: 5px solid #e74c3c;\n        }\n        \n        .tarjeta h4 {\n            font-size: 1.5em;\n            margin-bottom: 15px;\n            text-align: center;\n        }\n        \n        .tarjeta-2d h4 {\n            color: #3498db;\n        }\n        \n        .tarjeta-3d h4 {\n            color: #e74c3c;\n        }\n        \n        .tarjeta .icono-grande {\n            text-align: center;\n            font-size: 4em;\n            margin: 20px 0;\n        }\n        \n        .tarjeta p {\n            color: #555;\n            line-height: 1.7;\n            text-align: justify;\n        }\n        \n        .tarjeta ul {\n            margin: 15px 0;\n            padding-left: 25px;\n        }\n        \n        .tarjeta li {\n            color: #555;\n            margin: 8px 0;\n            line-height: 1.6;\n        }\n        \n        .ejemplo-visual {\n            background: #fff3cd;\n            border-left: 6px solid #ffc107;\n            padding: 25px;\n            border-radius: 10px;\n            margin: 30px 0;\n        }\n        \n        .ejemplo-visual h3 {\n            color: #856404;\n            margin-bottom: 15px;\n            font-size: 1.3em;\n        }\n        \n        .ejemplo-visual p {\n            color: #533f03;\n            line-height: 1.8;\n            font-size: 1.05em;\n        }\n        \n        .ejemplos-grid {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 20px;\n            margin-top: 20px;\n        }\n        \n        .ejemplo-item {\n            background: white;\n            padding: 15px;\n            border-radius: 10px;\n            text-align: center;\n            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);\n        }\n        \n        .ejemplo-item .emoji {\n            font-size: 3em;\n            margin: 10px 0;\n        }\n        \n        .ejemplo-item p {\n            color: #2c3e50;\n            font-weight: 600;\n            font-size: 0.95em;\n        }\n        \n        .nota-curiosa {\n            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);\n            padding: 20px;\n            border-radius: 12px;\n            margin: 30px 0;\n            border: 2px dashed #ff6b6b;\n        }\n        \n        .nota-curiosa h4 {\n            color: #c0392b;\n            margin-bottom: 10px;\n            font-size: 1.2em;\n        }\n        \n        .nota-curiosa p {\n            color: #2c3e50;\n            line-height: 1.7;\n        }\n        \n        @media (max-width: 768px) {\n            .contenido-container {\n                padding: 30px 20px;\n            }\n            \n            .titulo-principal {\n                font-size: 2em;\n            }\n            \n            .comparacion {\n                grid-template-columns: 1fr;\n            }\n            \n            .ejemplos-grid {\n                grid-template-columns: 1fr;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"contenido-container\"&gt;\n&lt;h1 class=\"titulo-principal\"&gt;🔷 ¿Qué son los Cuerpos Geométricos?&lt;/h1&gt;\n&lt;p class=\"subtitulo\"&gt;Descubriendo las formas en tres dimensiones&lt;/p&gt;\n&lt;div class=\"intro-box\"&gt;\n&lt;p&gt;Los cuerpos geométricos son figuras tridimensionales que ocupan un lugar en el espacio. A diferencia de las figuras planas que solo tienen dos dimensiones (largo y ancho), los cuerpos geométricos tienen tres dimensiones: largo, ancho y alto. ¡Están por todas partes a nuestro alrededor!&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"concepto-importante\"&gt;\n&lt;h3&gt;📐 Concepto Clave&lt;/h3&gt;\n&lt;p&gt;Un &lt;strong&gt;cuerpo geométrico&lt;/strong&gt; es una figura en tres dimensiones (3D) que tiene volumen y ocupa un espacio real. Mientras que una figura plana se puede dibujar en una hoja de papel, un cuerpo geométrico es un objeto que podemos sostener en nuestras manos.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"comparacion\"&gt;\n&lt;div class=\"tarjeta tarjeta-2d\"&gt;\n&lt;h4&gt;Figuras Planas (2D)&lt;/h4&gt;\n&lt;div class=\"icono-grande\"&gt;⬜&lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;Características:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Solo tienen largo y ancho&lt;/li&gt;\n&lt;li&gt;Son planas, sin grosor&lt;/li&gt;\n&lt;li&gt;Ejemplos: círculo, cuadrado, triángulo&lt;/li&gt;\n&lt;li&gt;Se pueden dibujar en papel&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"tarjeta tarjeta-3d\"&gt;\n&lt;h4&gt;Cuerpos Geométricos (3D)&lt;/h4&gt;\n&lt;div class=\"icono-grande\"&gt;🧊&lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;Características:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Tienen largo, ancho y alto&lt;/li&gt;\n&lt;li&gt;Ocupan espacio en el mundo real&lt;/li&gt;\n&lt;li&gt;Ejemplos: esfera, cubo, cilindro&lt;/li&gt;\n&lt;li&gt;Tienen volumen y se pueden tocar&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-visual\"&gt;\n&lt;h3&gt;👀 Ejemplos en tu Entorno&lt;/h3&gt;\n&lt;p&gt;Los cuerpos geométricos están presentes en muchos objetos de tu vida cotidiana. ¿Puedes identificarlos?&lt;/p&gt;\n&lt;div class=\"ejemplos-grid\"&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;🎾&lt;/div&gt;\n&lt;p&gt;Pelota = Esfera&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;📦&lt;/div&gt;\n&lt;p&gt;Caja = Cubo/Prisma&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;🥫&lt;/div&gt;\n&lt;p&gt;Lata = Cilindro&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;🏔️&lt;/div&gt;\n&lt;p&gt;Montaña = Cono&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;🎪&lt;/div&gt;\n&lt;p&gt;Carpa = Pirámide&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"ejemplo-item\"&gt;\n&lt;div class=\"emoji\"&gt;📚&lt;/div&gt;\n&lt;p&gt;Libro = Prisma&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"nota-curiosa\"&gt;\n&lt;h4&gt;💡 ¿Sabías que...?&lt;/h4&gt;\n&lt;p&gt;Los antiguos matemáticos griegos, especialmente Platón, estudiaron cinco cuerpos geométricos especiales llamados \"sólidos platónicos\". Estos son tan perfectos y simétricos que se encuentran en la naturaleza, desde cristales hasta virus. ¡Las matemáticas están en todas partes!&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203PIMRFB</odePageId><odeParentPageId>20251112075203AWLOCP</odeParentPageId><pageName>Clasificación de Cuerpos Geométricos</pageName><odeNavStructureOrder>3</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>Clasificación de Cuerpos Geométricos</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Clasificación de Cuerpos Geométricos</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203PIMRFB</odePageId><odeBlockId>20251112075203ANVAIX</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203PIMRFB</odePageId><odeBlockId>20251112075203ANVAIX</odeBlockId><odeIdeviceId>2025111123381364024L</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .contenido-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-principal {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitulo {
+            text-align: center;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        
+        .introduccion {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 6px solid #667eea;
+        }
+        
+        .introduccion p {
+            color: #2c3e50;
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .clasificacion-titulo {
+            text-align: center;
+            font-size: 2em;
+            color: #34495e;
+            margin: 50px 0 30px;
+            position: relative;
+        }
+        
+        .clasificacion-titulo::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+        
+        .categoria-poliedros {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 3px solid #ff9a76;
+        }
+        
+        .categoria-redondos {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 3px solid #7ec8e3;
+        }
+        
+        .categoria-titulo {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .categoria-descripcion {
+            color: #34495e;
+            font-size: 1.05em;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+        
+        .cuerpos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .cuerpo-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        
+        .cuerpo-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cuerpo-icono {
+            font-size: 4em;
+            margin: 15px 0;
+            animation: flotar 3s ease-in-out infinite;
+        }
+        
+        @keyframes flotar {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .cuerpo-card:nth-child(1) .cuerpo-icono { animation-delay: 0s; }
+        .cuerpo-card:nth-child(2) .cuerpo-icono { animation-delay: 0.5s; }
+        .cuerpo-card:nth-child(3) .cuerpo-icono { animation-delay: 1s; }
+        .cuerpo-card:nth-child(4) .cuerpo-icono { animation-delay: 1.5s; }
+        
+        .cuerpo-nombre {
+            font-size: 1.4em;
+            color: #2c3e50;
+            font-weight: bold;
+            margin: 15px 0 10px;
+        }
+        
+        .cuerpo-caracteristicas {
+            color: #555;
+            font-size: 0.95em;
+            line-height: 1.6;
+            text-align: left;
+        }
+        
+        .cuerpo-caracteristicas li {
+            margin: 8px 0;
+        }
+        
+        .dato-importante {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .dato-importante h3 {
+            color: #856404;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+        
+        .dato-importante p {
+            color: #533f03;
+            line-height: 1.8;
+        }
+        
+        .diferencia-clave {
+            background: #e8f5e9;
+            border: 2px solid #4caf50;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        
+        .diferencia-clave h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .diferencia-tabla {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .diferencia-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .diferencia-item h4 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .diferencia-item ul {
+            padding-left: 20px;
+        }
+        
+        .diferencia-item li {
+            color: #1b5e20;
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+        
+        @media (max-width: 768px) {
+            .contenido-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-principal {
+                font-size: 2em;
+            }
+            
+            .cuerpos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .diferencia-tabla {
+                grid-template-columns: 1fr;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="contenido-container"&gt;
+&lt;h1 class="titulo-principal"&gt;📊 Clasificación de Cuerpos Geométricos&lt;/h1&gt;
+&lt;p class="subtitulo"&gt;Conociendo las dos grandes familias&lt;/p&gt;
+&lt;div class="introduccion"&gt;
+&lt;p&gt;Los cuerpos geométricos se pueden clasificar en dos grandes grupos según la forma de sus superficies. Esta clasificación nos ayuda a entender mejor sus propiedades y a reconocerlos con mayor facilidad en nuestro entorno.&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2 class="clasificacion-titulo"&gt;🔷 Los Dos Grupos Principales&lt;/h2&gt;
+&lt;div class="categoria-poliedros"&gt;
+&lt;h3 class="categoria-titulo"&gt;📦 1. POLIEDROS&lt;/h3&gt;
+&lt;p class="categoria-descripcion"&gt;Los poliedros son cuerpos geométricos cuyas caras son todas polígonos planos (figuras geométricas cerradas). No tienen superficies curvas. Sus caras se unen formando aristas y vértices. Imagina cajas, dados o pirámides.&lt;/p&gt;
+&lt;div class="cuerpos-grid"&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;🧊&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Cubo&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;&lt;strong&gt;6 caras&lt;/strong&gt; cuadradas iguales&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;12 aristas&lt;/strong&gt; del mismo tamaño&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;8 vértices&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Ejemplo: dado, caja cuadrada&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;📦&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Prisma Rectangular&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;&lt;strong&gt;6 caras&lt;/strong&gt; rectangulares&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;12 aristas&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;8 vértices&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Ejemplo: caja de zapatos, libro&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;🔺&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Pirámide Base Cuadrada&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;&lt;strong&gt;5 caras&lt;/strong&gt; (1 cuadrada + 4 triangulares)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;8 aristas&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;5 vértices&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Ejemplo: pirámides de Egipto&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="categoria-redondos"&gt;
+&lt;h3 class="categoria-titulo"&gt;⚪ 2. CUERPOS REDONDOS&lt;/h3&gt;
+&lt;p class="categoria-descripcion"&gt;Los cuerpos redondos tienen al menos una superficie curva. No están formados completamente por caras planas. Son más suaves al tacto y pueden rodar fácilmente. Piensa en pelotas, latas o conos de helado.&lt;/p&gt;
+&lt;div class="cuerpos-grid"&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;⚪&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Esfera&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;Superficie completamente &lt;strong&gt;curva&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Todos los puntos están a la &lt;strong&gt;misma distancia&lt;/strong&gt; del centro&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No tiene&lt;/strong&gt; caras, aristas ni vértices&lt;/li&gt;
+&lt;li&gt;Ejemplo: pelota, planeta Tierra&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;🥫&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Cilindro&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;&lt;strong&gt;2 bases&lt;/strong&gt; circulares paralelas&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1 superficie&lt;/strong&gt; lateral curva&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2 aristas&lt;/strong&gt; circulares&lt;/li&gt;
+&lt;li&gt;Ejemplo: lata, tubo, vaso&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="cuerpo-card"&gt;
+&lt;div class="cuerpo-icono"&gt;🍦&lt;/div&gt;
+&lt;div class="cuerpo-nombre"&gt;Cono&lt;/div&gt;
+&lt;ul class="cuerpo-caracteristicas"&gt;
+&lt;li&gt;&lt;strong&gt;1 base&lt;/strong&gt; circular&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1 superficie&lt;/strong&gt; lateral curva&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1 vértice&lt;/strong&gt; en la punta&lt;/li&gt;
+&lt;li&gt;Ejemplo: cono de helado, gorro de fiesta&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="diferencia-clave"&gt;
+&lt;h3&gt;🔍 Diferencia Principal&lt;/h3&gt;
+&lt;div class="diferencia-tabla"&gt;
+&lt;div class="diferencia-item"&gt;
+&lt;h4&gt;POLIEDROS&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Todas sus caras son planas&lt;/li&gt;
+&lt;li&gt;Tienen vértices y aristas rectas&lt;/li&gt;
+&lt;li&gt;No pueden rodar fácilmente&lt;/li&gt;
+&lt;li&gt;Superficies formadas por polígonos&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="diferencia-item"&gt;
+&lt;h4&gt;CUERPOS REDONDOS&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Tienen al menos una superficie curva&lt;/li&gt;
+&lt;li&gt;Pueden no tener vértices&lt;/li&gt;
+&lt;li&gt;Pueden rodar con facilidad&lt;/li&gt;
+&lt;li&gt;Superficies curvas y suaves&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="dato-importante"&gt;
+&lt;h3&gt;💡 Dato Interesante&lt;/h3&gt;
+&lt;p&gt;El cilindro y el cono son llamados "cuerpos de revolución" porque se pueden formar haciendo girar una figura plana alrededor de un eje. ¿Sabías que una lata de refresco tiene forma de cilindro perfecto? ¡Los cuerpos geométricos están diseñados para ser funcionales!&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"2025111123381364024L","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);\n            min-height: 100vh;\n            padding: 40px 20px;\n        }\n        \n        .contenido-container {\n            max-width: 1100px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 20px;\n            padding: 50px;\n            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);\n            animation: fadeIn 0.8s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .titulo-principal {\n            text-align: center;\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin-bottom: 20px;\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-clip: text;\n        }\n        \n        .subtitulo {\n            text-align: center;\n            font-size: 1.2em;\n            color: #7f8c8d;\n            margin-bottom: 40px;\n        }\n        \n        .introduccion {\n            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);\n            padding: 25px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border-left: 6px solid #667eea;\n        }\n        \n        .introduccion p {\n            color: #2c3e50;\n            font-size: 1.1em;\n            line-height: 1.8;\n            text-align: justify;\n        }\n        \n        .clasificacion-titulo {\n            text-align: center;\n            font-size: 2em;\n            color: #34495e;\n            margin: 50px 0 30px;\n            position: relative;\n        }\n        \n        .clasificacion-titulo::after {\n            content: '';\n            position: absolute;\n            bottom: -10px;\n            left: 50%;\n            transform: translateX(-50%);\n            width: 80px;\n            height: 3px;\n            background: linear-gradient(90deg, #667eea, #764ba2);\n        }\n        \n        .categoria-poliedros {\n            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);\n            padding: 30px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border: 3px solid #ff9a76;\n        }\n        \n        .categoria-redondos {\n            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);\n            padding: 30px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border: 3px solid #7ec8e3;\n        }\n        \n        .categoria-titulo {\n            font-size: 1.8em;\n            color: #2c3e50;\n            margin-bottom: 20px;\n            display: flex;\n            align-items: center;\n            gap: 15px;\n        }\n        \n        .categoria-descripcion {\n            color: #34495e;\n            font-size: 1.05em;\n            line-height: 1.8;\n            margin-bottom: 25px;\n            text-align: justify;\n        }\n        \n        .cuerpos-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));\n            gap: 25px;\n            margin-top: 25px;\n        }\n        \n        .cuerpo-card {\n            background: white;\n            border-radius: 12px;\n            padding: 25px;\n            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);\n            transition: transform 0.3s ease, box-shadow 0.3s ease;\n            text-align: center;\n        }\n        \n        .cuerpo-card:hover {\n            transform: translateY(-8px) scale(1.03);\n            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);\n        }\n        \n        .cuerpo-icono {\n            font-size: 4em;\n            margin: 15px 0;\n            animation: flotar 3s ease-in-out infinite;\n        }\n        \n        @keyframes flotar {\n            0%, 100% {\n                transform: translateY(0px);\n            }\n            50% {\n                transform: translateY(-10px);\n            }\n        }\n        \n        .cuerpo-card:nth-child(1) .cuerpo-icono { animation-delay: 0s; }\n        .cuerpo-card:nth-child(2) .cuerpo-icono { animation-delay: 0.5s; }\n        .cuerpo-card:nth-child(3) .cuerpo-icono { animation-delay: 1s; }\n        .cuerpo-card:nth-child(4) .cuerpo-icono { animation-delay: 1.5s; }\n        \n        .cuerpo-nombre {\n            font-size: 1.4em;\n            color: #2c3e50;\n            font-weight: bold;\n            margin: 15px 0 10px;\n        }\n        \n        .cuerpo-caracteristicas {\n            color: #555;\n            font-size: 0.95em;\n            line-height: 1.6;\n            text-align: left;\n        }\n        \n        .cuerpo-caracteristicas li {\n            margin: 8px 0;\n        }\n        \n        .dato-importante {\n            background: #fff3cd;\n            border-left: 6px solid #ffc107;\n            padding: 20px;\n            border-radius: 10px;\n            margin: 30px 0;\n        }\n        \n        .dato-importante h3 {\n            color: #856404;\n            margin-bottom: 12px;\n            font-size: 1.3em;\n        }\n        \n        .dato-importante p {\n            color: #533f03;\n            line-height: 1.8;\n        }\n        \n        .diferencia-clave {\n            background: #e8f5e9;\n            border: 2px solid #4caf50;\n            border-radius: 12px;\n            padding: 25px;\n            margin: 30px 0;\n        }\n        \n        .diferencia-clave h3 {\n            color: #2e7d32;\n            margin-bottom: 15px;\n            font-size: 1.3em;\n        }\n        \n        .diferencia-tabla {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 15px;\n        }\n        \n        .diferencia-item {\n            background: white;\n            padding: 15px;\n            border-radius: 8px;\n            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n        }\n        \n        .diferencia-item h4 {\n            color: #2e7d32;\n            margin-bottom: 10px;\n            font-size: 1.1em;\n        }\n        \n        .diferencia-item ul {\n            padding-left: 20px;\n        }\n        \n        .diferencia-item li {\n            color: #1b5e20;\n            margin: 5px 0;\n            font-size: 0.95em;\n        }\n        \n        @media (max-width: 768px) {\n            .contenido-container {\n                padding: 30px 20px;\n            }\n            \n            .titulo-principal {\n                font-size: 2em;\n            }\n            \n            .cuerpos-grid {\n                grid-template-columns: 1fr;\n            }\n            \n            .diferencia-tabla {\n                grid-template-columns: 1fr;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"contenido-container\"&gt;\n&lt;h1 class=\"titulo-principal\"&gt;📊 Clasificación de Cuerpos Geométricos&lt;/h1&gt;\n&lt;p class=\"subtitulo\"&gt;Conociendo las dos grandes familias&lt;/p&gt;\n&lt;div class=\"introduccion\"&gt;\n&lt;p&gt;Los cuerpos geométricos se pueden clasificar en dos grandes grupos según la forma de sus superficies. Esta clasificación nos ayuda a entender mejor sus propiedades y a reconocerlos con mayor facilidad en nuestro entorno.&lt;/p&gt;\n&lt;/div&gt;\n&lt;h2 class=\"clasificacion-titulo\"&gt;🔷 Los Dos Grupos Principales&lt;/h2&gt;\n&lt;div class=\"categoria-poliedros\"&gt;\n&lt;h3 class=\"categoria-titulo\"&gt;📦 1. POLIEDROS&lt;/h3&gt;\n&lt;p class=\"categoria-descripcion\"&gt;Los poliedros son cuerpos geométricos cuyas caras son todas polígonos planos (figuras geométricas cerradas). No tienen superficies curvas. Sus caras se unen formando aristas y vértices. Imagina cajas, dados o pirámides.&lt;/p&gt;\n&lt;div class=\"cuerpos-grid\"&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;🧊&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Cubo&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;&lt;strong&gt;6 caras&lt;/strong&gt; cuadradas iguales&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;12 aristas&lt;/strong&gt; del mismo tamaño&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;8 vértices&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Ejemplo: dado, caja cuadrada&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;📦&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Prisma Rectangular&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;&lt;strong&gt;6 caras&lt;/strong&gt; rectangulares&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;12 aristas&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;8 vértices&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Ejemplo: caja de zapatos, libro&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;🔺&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Pirámide Base Cuadrada&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;&lt;strong&gt;5 caras&lt;/strong&gt; (1 cuadrada + 4 triangulares)&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;8 aristas&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;5 vértices&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Ejemplo: pirámides de Egipto&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"categoria-redondos\"&gt;\n&lt;h3 class=\"categoria-titulo\"&gt;⚪ 2. CUERPOS REDONDOS&lt;/h3&gt;\n&lt;p class=\"categoria-descripcion\"&gt;Los cuerpos redondos tienen al menos una superficie curva. No están formados completamente por caras planas. Son más suaves al tacto y pueden rodar fácilmente. Piensa en pelotas, latas o conos de helado.&lt;/p&gt;\n&lt;div class=\"cuerpos-grid\"&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;⚪&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Esfera&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;Superficie completamente &lt;strong&gt;curva&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Todos los puntos están a la &lt;strong&gt;misma distancia&lt;/strong&gt; del centro&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;No tiene&lt;/strong&gt; caras, aristas ni vértices&lt;/li&gt;\n&lt;li&gt;Ejemplo: pelota, planeta Tierra&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;🥫&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Cilindro&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;&lt;strong&gt;2 bases&lt;/strong&gt; circulares paralelas&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;1 superficie&lt;/strong&gt; lateral curva&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;2 aristas&lt;/strong&gt; circulares&lt;/li&gt;\n&lt;li&gt;Ejemplo: lata, tubo, vaso&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"cuerpo-card\"&gt;\n&lt;div class=\"cuerpo-icono\"&gt;🍦&lt;/div&gt;\n&lt;div class=\"cuerpo-nombre\"&gt;Cono&lt;/div&gt;\n&lt;ul class=\"cuerpo-caracteristicas\"&gt;\n&lt;li&gt;&lt;strong&gt;1 base&lt;/strong&gt; circular&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;1 superficie&lt;/strong&gt; lateral curva&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;1 vértice&lt;/strong&gt; en la punta&lt;/li&gt;\n&lt;li&gt;Ejemplo: cono de helado, gorro de fiesta&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"diferencia-clave\"&gt;\n&lt;h3&gt;🔍 Diferencia Principal&lt;/h3&gt;\n&lt;div class=\"diferencia-tabla\"&gt;\n&lt;div class=\"diferencia-item\"&gt;\n&lt;h4&gt;POLIEDROS&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Todas sus caras son planas&lt;/li&gt;\n&lt;li&gt;Tienen vértices y aristas rectas&lt;/li&gt;\n&lt;li&gt;No pueden rodar fácilmente&lt;/li&gt;\n&lt;li&gt;Superficies formadas por polígonos&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=\"diferencia-item\"&gt;\n&lt;h4&gt;CUERPOS REDONDOS&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Tienen al menos una superficie curva&lt;/li&gt;\n&lt;li&gt;Pueden no tener vértices&lt;/li&gt;\n&lt;li&gt;Pueden rodar con facilidad&lt;/li&gt;\n&lt;li&gt;Superficies curvas y suaves&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"dato-importante\"&gt;\n&lt;h3&gt;💡 Dato Interesante&lt;/h3&gt;\n&lt;p&gt;El cilindro y el cono son llamados \"cuerpos de revolución\" porque se pueden formar haciendo girar una figura plana alrededor de un eje. ¿Sabías que una lata de refresco tiene forma de cilindro perfecto? ¡Los cuerpos geométricos están diseñados para ser funcionales!&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203NUTPYA</odePageId><odeParentPageId>20251112075203AWLOCP</odeParentPageId><pageName>Elementos y Propiedades</pageName><odeNavStructureOrder>4</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value>Elementos y Propiedades</value></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Elementos y Propiedades</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203NUTPYA</odePageId><odeBlockId>20251112075203UPDTNR</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203NUTPYA</odePageId><odeBlockId>20251112075203UPDTNR</odeBlockId><odeIdeviceId>20251112011849231ZK9</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .contenido-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-principal {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitulo {
+            text-align: center;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        
+        .introduccion {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 6px solid #ff6b6b;
+        }
+        
+        .introduccion p {
+            color: #2c3e50;
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .seccion-titulo {
+            font-size: 2em;
+            color: #34495e;
+            margin: 50px 0 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .elemento-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-left: 6px solid;
+            transition: transform 0.3s ease;
+        }
+        
+        .elemento-card:hover {
+            transform: translateX(8px);
+        }
+        
+        .elemento-card.caras {
+            border-left-color: #3498db;
+        }
+        
+        .elemento-card.vertices {
+            border-left-color: #e74c3c;
+        }
+        
+        .elemento-card.aristas {
+            border-left-color: #2ecc71;
+        }
+        
+        .elemento-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .elemento-icono {
+            font-size: 3em;
+        }
+        
+        .elemento-info h3 {
+            font-size: 1.6em;
+            color: #2c3e50;
+        }
+        
+        .elemento-definicion {
+            color: #555;
+            font-size: 1.05em;
+            line-height: 1.8;
+            margin: 15px 0;
+            text-align: justify;
+        }
+        
+        .ejemplo-simple {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            color: #34495e;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .tabla-resumen {
+            margin: 40px 0;
+            overflow-x: auto;
+        }
+        
+        .tabla-resumen h3 {
+            text-align: center;
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        thead {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+        
+        th {
+            padding: 15px;
+            text-align: center;
+            font-size: 1em;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ecf0f1;
+            color: #2c3e50;
+        }
+        
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+        
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .cuerpo-nombre-col {
+            font-weight: bold;
+            text-align: left;
+            color: #667eea;
+        }
+
+        .actividades-intro {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 60px 0 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+            animation: fadeIn 1s ease-in;
+        }
+
+        .actividades-titulo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .icono-actividades {
+            font-size: 3em;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .actividades-intro h2 {
+            color: white;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .actividades-descripcion {
+            color: white;
+            font-size: 1.2em;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        .actividades-descripcion strong {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-weight: 700;
+        }
+
+        .actividades-container {
+            margin: 40px 0;
+        }
+
+        .actividad-box {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+            border: 3px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .actividad-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(102, 126, 234, 0.25);
+        }
+
+        .actividad-header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .actividad-header h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .actividad-header p {
+            color: #666;
+            font-size: 1.1em;
+            font-style: italic;
+        }
+
+        .evaluacion-section {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 50px;
+            border-radius: 20px;
+            margin: 60px 0 40px;
+            box-shadow: 0 10px 40px rgba(255, 152, 0, 0.2);
+        }
+
+        .evaluacion-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .icono-evaluacion {
+            font-size: 3em;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .evaluacion-header h2 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+        }
+
+        .evaluacion-descripcion {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 1.2em;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-weight: 500;
+        }
+
+        .pregunta-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #667eea;
+        }
+
+        .pregunta-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .pregunta-card.correcta {
+            border-left-color: #28a745;
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        }
+
+        .pregunta-card.incorrecta {
+            border-left-color: #dc3545;
+            background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+        }
+
+        .pregunta-numero {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-right: 15px;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .pregunta-contenido {
+            display: inline-block;
+            width: calc(100% - 60px);
+            vertical-align: top;
+        }
+
+        .pregunta-texto {
+            color: #2c3e50;
+            font-size: 1.15em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .opciones {
+            margin-top: 15px;
+        }
+
+        .opcion {
+            display: block;
+            background: #f8f9fa;
+            padding: 15px 20px;
+            margin: 10px 0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .opcion:hover {
+            background: #e3f2fd;
+            border-color: #667eea;
+            transform: translateX(5px);
+        }
+
+        .opcion input[type="radio"] {
+            margin-right: 12px;
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+        }
+
+        .opcion span {
+            font-size: 1.05em;
+            color: #2c3e50;
+            vertical-align: middle;
+        }
+
+        .btn-calificar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.3em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 40px auto;
+            display: block;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-calificar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+        }
+
+        .resultado-final {
+            display: none;
+            margin-top: 40px;
+        }
+
+        .resultado-final.show {
+            display: block;
+            animation: slideDown 0.6s ease;
+        }
+
+        .resultado-contenido {
+            background: linear-gradient(135deg, #fff, #f8f9fa);
+            border: 4px solid #28a745;
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            box-shadow: 0 15px 50px rgba(40, 167, 69, 0.3);
+        }
+
+        .resultado-contenido h3 {
+            color: #28a745;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .nota-display {
+            margin: 30px 0;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nota-label {
+            display: block;
+            color: #666;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+
+        .nota-valor {
+            font-size: 5em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nota-total {
+            font-size: 2em;
+            color: #666;
+        }
+
+        .mensaje-motivacional {
+            background: linear-gradient(135deg, #fff3cd 0%, #fff9e6 100%);
+            border: 2px solid #ffc107;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            color: #2c3e50;
+            font-size: 1.3em;
+            line-height: 1.8;
+            font-style: italic;
+            font-weight: 500;
+            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.2);
+        }
+
+        .btn-reintentar {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-weight: bold;
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-reintentar:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255, 107, 107, 0.6);
+        }
+        
+        @media (max-width: 768px) {
+            .contenido-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-principal {
+                font-size: 2em;
+            }
+            
+            table {
+                font-size: 0.9em;
+            }
+            
+            th, td {
+                padding: 10px 5px;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="contenido-container"&gt;
+&lt;h1 class="titulo-principal"&gt;🔍 Elementos y Propiedades&lt;/h1&gt;
+&lt;p class="subtitulo"&gt;Conociendo las partes de los cuerpos geométricos&lt;/p&gt;
+&lt;div class="introduccion"&gt;
+&lt;p&gt;Cada cuerpo geométrico está formado por diferentes elementos que lo hacen único. Conocer estos elementos nos permite describirlos con precisión y entender mejor sus propiedades. Los tres elementos principales son: caras, vértices y aristas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2 class="seccion-titulo"&gt;📚 Conceptos Fundamentales&lt;/h2&gt;
+&lt;div class="elemento-card caras"&gt;
+&lt;div class="elemento-header"&gt;
+&lt;div class="elemento-icono"&gt;📄&lt;/div&gt;
+&lt;div class="elemento-info"&gt;
+&lt;h3&gt;CARAS&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="elemento-definicion"&gt;Las &lt;strong&gt;caras&lt;/strong&gt; son las superficies planas que forman el cuerpo geométrico. En los poliedros, todas las caras son polígonos (cuadrados, rectángulos, triángulos). En los cuerpos redondos, pueden ser curvas o circulares.&lt;/p&gt;
+&lt;div class="ejemplo-simple"&gt;💡 Ejemplo: Un cubo tiene 6 caras cuadradas. Una lata (cilindro) tiene 3 caras: 2 circulares y 1 curva.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="elemento-card vertices"&gt;
+&lt;div class="elemento-header"&gt;
+&lt;div class="elemento-icono"&gt;📍&lt;/div&gt;
+&lt;div class="elemento-info"&gt;
+&lt;h3&gt;VÉRTICES&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="elemento-definicion"&gt;Los &lt;strong&gt;vértices&lt;/strong&gt; son los puntos donde se encuentran tres o más aristas. Son las "esquinas" del cuerpo geométrico. No todos los cuerpos tienen vértices (por ejemplo, la esfera no tiene ninguno).&lt;/p&gt;
+&lt;div class="ejemplo-simple"&gt;💡 Ejemplo: Un cubo tiene 8 vértices (8 esquinas). Un cono tiene 1 vértice en su punta.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="elemento-card aristas"&gt;
+&lt;div class="elemento-header"&gt;
+&lt;div class="elemento-icono"&gt;📏&lt;/div&gt;
+&lt;div class="elemento-info"&gt;
+&lt;h3&gt;ARISTAS&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="elemento-definicion"&gt;Las &lt;strong&gt;aristas&lt;/strong&gt; son las líneas donde se unen dos caras. Son los "bordes" del cuerpo geométrico. En los poliedros son segmentos rectos, mientras que en algunos cuerpos redondos pueden ser curvas.&lt;/p&gt;
+&lt;div class="ejemplo-simple"&gt;💡 Ejemplo: Un cubo tiene 12 aristas. Un cilindro tiene 2 aristas circulares en sus bases.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="tabla-resumen"&gt;
+&lt;h3&gt;📊 Tabla Resumen de Elementos&lt;/h3&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Cuerpo Geométrico&lt;/th&gt;
+&lt;th&gt;Caras&lt;/th&gt;
+&lt;th&gt;Vértices&lt;/th&gt;
+&lt;th&gt;Aristas&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;🧊 Cubo&lt;/td&gt;
+&lt;td&gt;6&lt;/td&gt;
+&lt;td&gt;8&lt;/td&gt;
+&lt;td&gt;12&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;📦 Prisma Rectangular&lt;/td&gt;
+&lt;td&gt;6&lt;/td&gt;
+&lt;td&gt;8&lt;/td&gt;
+&lt;td&gt;12&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;🔺 Pirámide Base Cuadrada&lt;/td&gt;
+&lt;td&gt;5&lt;/td&gt;
+&lt;td&gt;5&lt;/td&gt;
+&lt;td&gt;8&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;⚪ Esfera&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;🥫 Cilindro&lt;/td&gt;
+&lt;td&gt;3&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;2&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td class="cuerpo-nombre-col"&gt;🍦 Cono&lt;/td&gt;
+&lt;td&gt;2&lt;/td&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;div class="actividades-intro"&gt;
+&lt;div class="actividades-titulo"&gt;&lt;span class="icono-actividades"&gt;🎯&lt;/span&gt;
+&lt;h2&gt;¡Hora de Practicar!&lt;/h2&gt;
+&lt;/div&gt;
+&lt;p class="actividades-descripcion"&gt;Ahora que conoces los elementos de los cuerpos geométricos, es momento de poner en práctica lo aprendido. Completa las siguientes actividades interactivas. &lt;strong&gt;Cada una viene con su retroalimentación personalizada&lt;/strong&gt; para ayudarte a entender mejor los conceptos. ¡No te preocupes si te equivocas, aprender es un proceso! 🌟&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="actividades-container"&gt;
+&lt;div class="actividad-box"&gt;
+&lt;div class="actividad-header"&gt;
+&lt;h3&gt;🎲 Actividad 1: Agrupa los Cuerpos Geométricos&lt;/h3&gt;
+&lt;p&gt;Clasifica correctamente cada figura según sus características&lt;/p&gt;
+&lt;/div&gt;
+&lt;iframe width="1920" height="1440" style="border: none; border-radius: 10px;" src="{{context_path}}/20251112011849231ZK9/agrupar.html"&gt;&lt;/iframe&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="actividad-box"&gt;
+&lt;div class="actividad-header"&gt;
+&lt;h3&gt;✍️ Actividad 2: Completa los Elementos&lt;/h3&gt;
+&lt;p&gt;Identifica y cuenta caras, vértices y aristas de cada cuerpo&lt;/p&gt;
+&lt;/div&gt;
+&lt;iframe width="100%" height="600" style="border: none; border-radius: 10px;" src="{{context_path}}/20251112011849231ZK9/completa.html"&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="evaluacion-section"&gt;
+&lt;div class="evaluacion-header"&gt;&lt;span class="icono-evaluacion"&gt;📝&lt;/span&gt;
+&lt;h2&gt;Evaluación Final&lt;/h2&gt;
+&lt;/div&gt;
+&lt;p class="evaluacion-descripcion"&gt;¡Excelente trabajo hasta aquí! Ahora es momento de demostrar todo lo que has aprendido. Responde estas 10 preguntas con calma y confianza. ¡Tú puedes! 💪&lt;/p&gt;
+&lt;!-- Pregunta 1 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;1&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;¿Cuántas caras tiene un cubo?&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p1" value="a"&gt; &lt;span&gt;4 caras&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p1" value="b"&gt; &lt;span&gt;6 caras&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p1" value="c"&gt; &lt;span&gt;8 caras&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 2 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;2&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;Los vértices son los puntos donde se encuentran tres o más aristas.&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p2" value="v"&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p2" value="f"&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 3 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;3&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;¿Cuál de estos cuerpos geométricos NO tiene vértices?&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p3" value="a"&gt; &lt;span&gt;🧊 Cubo&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p3" value="b"&gt; &lt;span&gt;⚪ Esfera&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p3" value="c"&gt; &lt;span&gt;🔺 Pirámide&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 4 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;4&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;Las aristas son las superficies planas que forman el cuerpo geométrico.&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p4" value="v"&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p4" value="f"&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 5 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;5&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;¿Cuántos vértices tiene una pirámide de base cuadrada?&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p5" value="a"&gt; &lt;span&gt;4 vértices&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p5" value="b"&gt; &lt;span&gt;5 vértices&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p5" value="c"&gt; &lt;span&gt;8 vértices&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 6 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;6&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;Un cilindro tiene 3 caras: 2 circulares y 1 curva.&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p6" value="v"&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p6" value="f"&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 7 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;7&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;¿Cuántas aristas tiene un cubo?&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p7" value="a"&gt; &lt;span&gt;8 aristas&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p7" value="b"&gt; &lt;span&gt;12 aristas&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p7" value="c"&gt; &lt;span&gt;6 aristas&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 8 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;8&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;Un cono tiene 1 vértice en su punta.&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p8" value="v"&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p8" value="f"&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 9 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;9&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;¿Qué elementos tiene una esfera?&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p9" value="a"&gt; &lt;span&gt;1 cara curva&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p9" value="b"&gt; &lt;span&gt;No tiene caras, vértices ni aristas&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p9" value="c"&gt; &lt;span&gt;Infinitos vértices&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Pregunta 10 --&gt;
+&lt;div class="pregunta-card"&gt;
+&lt;div class="pregunta-numero"&gt;10&lt;/div&gt;
+&lt;div class="pregunta-contenido"&gt;
+&lt;p class="pregunta-texto"&gt;Las caras de un poliedro siempre son polígonos (figuras planas).&lt;/p&gt;
+&lt;div class="opciones"&gt;&lt;label class="opcion"&gt; &lt;input type="radio" name="p10" value="v"&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class="opcion"&gt; &lt;input type="radio" name="p10" value="f"&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;button class="btn-calificar" onclick="calificarEvaluacion()"&gt; ✨ Calificar Evaluación ✨ &lt;/button&gt;
+&lt;div class="resultado-final" id="resultadoFinal"&gt;
+&lt;div class="resultado-contenido"&gt;
+&lt;h3&gt;🎉 ¡Evaluación Completada! 🎉&lt;/h3&gt;
+&lt;div class="nota-display"&gt;&lt;span class="nota-label"&gt;Tu calificación:&lt;/span&gt; &lt;span class="nota-valor" id="notaValor"&gt;0&lt;/span&gt; &lt;span class="nota-total"&gt;/ 10&lt;/span&gt;&lt;/div&gt;
+&lt;div class="mensaje-motivacional" id="mensajeMotivacional"&gt;&lt;/div&gt;
+&lt;button class="btn-reintentar" onclick="reiniciarEvaluacion()"&gt; 🔄 Intentar de Nuevo &lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;
+&lt;script&gt;
+        // Respuestas correctas
+        const respuestasCorrectas = {
+            p1: 'b',  // 6 caras
+            p2: 'v',  // Verdadero
+            p3: 'b',  // Esfera
+            p4: 'f',  // Falso (eso son las caras, no las aristas)
+            p5: 'b',  // 5 vértices
+            p6: 'v',  // Verdadero
+            p7: 'b',  // 12 aristas
+            p8: 'v',  // Verdadero
+            p9: 'b',  // No tiene caras, vértices ni aristas
+            p10: 'v'  // Verdadero
+        };
+
+        function calificarEvaluacion() {
+            let correctas = 0;
+            let totalPreguntas = 10;
+            
+            // Verificar cada respuesta
+            for (let i = 1; i &lt;= totalPreguntas; i++) {
+                const pregunta = `p${i}`;
+                const respuestaSeleccionada = document.querySelector(`input[name="${pregunta}"]:checked`);
+                const tarjetaPregunta = document.querySelectorAll('.pregunta-card')[i-1];
+                
+                if (respuestaSeleccionada) {
+                    if (respuestaSeleccionada.value === respuestasCorrectas[pregunta]) {
+                        correctas++;
+                        tarjetaPregunta.classList.add('correcta');
+                        tarjetaPregunta.classList.remove('incorrecta');
+                    } else {
+                        tarjetaPregunta.classList.add('incorrecta');
+                        tarjetaPregunta.classList.remove('correcta');
+                    }
+                }
+            }
+
+            // Mostrar resultado
+            const nota = correctas;
+            document.getElementById('notaValor').textContent = nota;
+            
+            // Mensaje motivacional según la nota
+            let mensaje = '';
+            if (nota === 10) {
+                mensaje = '¡PERFECTO! 🌟 Eres un maestro de los cuerpos geométricos. Tu esfuerzo y dedicación son admirables. ¡Sigue brillando así!';
+            } else if (nota &gt;= 8) {
+                mensaje = '¡EXCELENTE! 🎯 Dominas muy bien el tema. Has demostrado gran comprensión de los conceptos. ¡Estás en el camino correcto!';
+            } else if (nota &gt;= 6) {
+                mensaje = '¡MUY BIEN! 👏 Vas por buen camino. Has aprendido mucho y con un poco más de práctica serás experto. ¡No te rindas!';
+            } else if (nota &gt;= 4) {
+                mensaje = '¡BUEN INTENTO! 💪 Estás aprendiendo paso a paso. Revisa los conceptos y vuelve a intentarlo. Cada error es una oportunidad para crecer. ¡Tú puedes!';
+            } else {
+                mensaje = '¡SIGUE ADELANTE! 🌱 El aprendizaje es un proceso y cada intento te acerca más al éxito. Repasa los conceptos con calma y vuelve a intentarlo. ¡Confío en ti!';
+            }
+            
+            document.getElementById('mensajeMotivacional').textContent = mensaje;
+            document.getElementById('resultadoFinal').classList.add('show');
+            
+            // Scroll suave al resultado
+            document.getElementById('resultadoFinal').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function reiniciarEvaluacion() {
+            // Limpiar todas las selecciones
+            const radios = document.querySelectorAll('input[type="radio"]');
+            radios.forEach(radio =&gt; radio.checked = false);
+            
+            // Quitar clases de correcto/incorrecto
+            const tarjetas = document.querySelectorAll('.pregunta-card');
+            tarjetas.forEach(tarjeta =&gt; {
+                tarjeta.classList.remove('correcta', 'incorrecta');
+            });
+            
+            // Ocultar resultado
+            document.getElementById('resultadoFinal').classList.remove('show');
+            
+            // Scroll al inicio de la evaluación
+            document.querySelector('.evaluacion-section').scrollIntoView({ behavior: 'smooth' });
+        }
+    &lt;/script&gt;
+&lt;/p&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251112011849231ZK9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);\n            min-height: 100vh;\n            padding: 40px 20px;\n        }\n        \n        .contenido-container {\n            max-width: 1100px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 20px;\n            padding: 50px;\n            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);\n            animation: fadeIn 0.8s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .titulo-principal {\n            text-align: center;\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin-bottom: 20px;\n            background: linear-gradient(135deg, #f093fb, #f5576c);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-clip: text;\n        }\n        \n        .subtitulo {\n            text-align: center;\n            font-size: 1.2em;\n            color: #7f8c8d;\n            margin-bottom: 40px;\n        }\n        \n        .introduccion {\n            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);\n            padding: 25px;\n            border-radius: 15px;\n            margin: 30px 0;\n            border-left: 6px solid #ff6b6b;\n        }\n        \n        .introduccion p {\n            color: #2c3e50;\n            font-size: 1.1em;\n            line-height: 1.8;\n            text-align: justify;\n        }\n        \n        .seccion-titulo {\n            font-size: 2em;\n            color: #34495e;\n            margin: 50px 0 30px;\n            padding-bottom: 15px;\n            border-bottom: 3px solid #667eea;\n        }\n        \n        .elemento-card {\n            background: white;\n            border-radius: 15px;\n            padding: 25px;\n            margin: 25px 0;\n            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);\n            border-left: 6px solid;\n            transition: transform 0.3s ease;\n        }\n        \n        .elemento-card:hover {\n            transform: translateX(8px);\n        }\n        \n        .elemento-card.caras {\n            border-left-color: #3498db;\n        }\n        \n        .elemento-card.vertices {\n            border-left-color: #e74c3c;\n        }\n        \n        .elemento-card.aristas {\n            border-left-color: #2ecc71;\n        }\n        \n        .elemento-header {\n            display: flex;\n            align-items: center;\n            gap: 15px;\n            margin-bottom: 15px;\n        }\n        \n        .elemento-icono {\n            font-size: 3em;\n        }\n        \n        .elemento-info h3 {\n            font-size: 1.6em;\n            color: #2c3e50;\n        }\n        \n        .elemento-definicion {\n            color: #555;\n            font-size: 1.05em;\n            line-height: 1.8;\n            margin: 15px 0;\n            text-align: justify;\n        }\n        \n        .ejemplo-simple {\n            background: #f8f9fa;\n            padding: 15px;\n            border-radius: 8px;\n            color: #34495e;\n            margin-top: 10px;\n            font-style: italic;\n        }\n        \n        .tabla-resumen {\n            margin: 40px 0;\n            overflow-x: auto;\n        }\n        \n        .tabla-resumen h3 {\n            text-align: center;\n            font-size: 1.8em;\n            color: #2c3e50;\n            margin-bottom: 25px;\n        }\n        \n        table {\n            width: 100%;\n            border-collapse: collapse;\n            background: white;\n            border-radius: 10px;\n            overflow: hidden;\n            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);\n        }\n        \n        thead {\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            color: white;\n        }\n        \n        th {\n            padding: 15px;\n            text-align: center;\n            font-size: 1em;\n            font-weight: 600;\n        }\n        \n        td {\n            padding: 12px;\n            text-align: center;\n            border-bottom: 1px solid #ecf0f1;\n            color: #2c3e50;\n        }\n        \n        tbody tr:hover {\n            background: #f8f9fa;\n        }\n        \n        tbody tr:last-child td {\n            border-bottom: none;\n        }\n        \n        .cuerpo-nombre-col {\n            font-weight: bold;\n            text-align: left;\n            color: #667eea;\n        }\n\n        .actividades-intro {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            padding: 40px;\n            border-radius: 20px;\n            margin: 60px 0 40px;\n            text-align: center;\n            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);\n            animation: fadeIn 1s ease-in;\n        }\n\n        .actividades-titulo {\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            gap: 15px;\n            margin-bottom: 20px;\n        }\n\n        .icono-actividades {\n            font-size: 3em;\n            animation: bounce 2s infinite;\n        }\n\n        @keyframes bounce {\n            0%, 100% {\n                transform: translateY(0);\n            }\n            50% {\n                transform: translateY(-10px);\n            }\n        }\n\n        .actividades-intro h2 {\n            color: white;\n            font-size: 2.5em;\n            margin: 0;\n            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);\n        }\n\n        .actividades-descripcion {\n            color: white;\n            font-size: 1.2em;\n            line-height: 1.8;\n            max-width: 900px;\n            margin: 0 auto;\n            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);\n        }\n\n        .actividades-descripcion strong {\n            background: rgba(255, 255, 255, 0.2);\n            padding: 2px 8px;\n            border-radius: 5px;\n            font-weight: 700;\n        }\n\n        .actividades-container {\n            margin: 40px 0;\n        }\n\n        .actividad-box {\n            background: white;\n            border-radius: 15px;\n            padding: 30px;\n            margin: 30px 0;\n            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);\n            border: 3px solid #667eea;\n            transition: all 0.3s ease;\n        }\n\n        .actividad-box:hover {\n            transform: translateY(-5px);\n            box-shadow: 0 12px 40px rgba(102, 126, 234, 0.25);\n        }\n\n        .actividad-header {\n            text-align: center;\n            margin-bottom: 25px;\n            padding-bottom: 20px;\n            border-bottom: 2px solid #e0e0e0;\n        }\n\n        .actividad-header h3 {\n            color: #667eea;\n            font-size: 1.8em;\n            margin-bottom: 10px;\n        }\n\n        .actividad-header p {\n            color: #666;\n            font-size: 1.1em;\n            font-style: italic;\n        }\n\n        .evaluacion-section {\n            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);\n            padding: 50px;\n            border-radius: 20px;\n            margin: 60px 0 40px;\n            box-shadow: 0 10px 40px rgba(255, 152, 0, 0.2);\n        }\n\n        .evaluacion-header {\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            gap: 15px;\n            margin-bottom: 20px;\n        }\n\n        .icono-evaluacion {\n            font-size: 3em;\n            animation: pulse 2s infinite;\n        }\n\n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.1);\n            }\n        }\n\n        .evaluacion-header h2 {\n            color: #2c3e50;\n            font-size: 2.5em;\n            margin: 0;\n            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);\n        }\n\n        .evaluacion-descripcion {\n            text-align: center;\n            color: #2c3e50;\n            font-size: 1.2em;\n            line-height: 1.8;\n            max-width: 800px;\n            margin: 0 auto 40px;\n            font-weight: 500;\n        }\n\n        .pregunta-card {\n            background: white;\n            border-radius: 15px;\n            padding: 25px;\n            margin: 25px 0;\n            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);\n            transition: all 0.3s ease;\n            border-left: 5px solid #667eea;\n        }\n\n        .pregunta-card:hover {\n            transform: translateX(5px);\n            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);\n        }\n\n        .pregunta-card.correcta {\n            border-left-color: #28a745;\n            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);\n        }\n\n        .pregunta-card.incorrecta {\n            border-left-color: #dc3545;\n            background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);\n        }\n\n        .pregunta-numero {\n            display: inline-flex;\n            align-items: center;\n            justify-content: center;\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            color: white;\n            width: 45px;\n            height: 45px;\n            border-radius: 50%;\n            font-size: 1.3em;\n            font-weight: bold;\n            margin-right: 15px;\n            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);\n        }\n\n        .pregunta-contenido {\n            display: inline-block;\n            width: calc(100% - 60px);\n            vertical-align: top;\n        }\n\n        .pregunta-texto {\n            color: #2c3e50;\n            font-size: 1.15em;\n            font-weight: 600;\n            margin-bottom: 15px;\n            line-height: 1.6;\n        }\n\n        .opciones {\n            margin-top: 15px;\n        }\n\n        .opcion {\n            display: block;\n            background: #f8f9fa;\n            padding: 15px 20px;\n            margin: 10px 0;\n            border-radius: 10px;\n            cursor: pointer;\n            transition: all 0.3s ease;\n            border: 2px solid transparent;\n        }\n\n        .opcion:hover {\n            background: #e3f2fd;\n            border-color: #667eea;\n            transform: translateX(5px);\n        }\n\n        .opcion input[type=\"radio\"] {\n            margin-right: 12px;\n            cursor: pointer;\n            width: 18px;\n            height: 18px;\n        }\n\n        .opcion span {\n            font-size: 1.05em;\n            color: #2c3e50;\n            vertical-align: middle;\n        }\n\n        .btn-calificar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            border: none;\n            padding: 18px 50px;\n            font-size: 1.3em;\n            border-radius: 50px;\n            cursor: pointer;\n            margin: 40px auto;\n            display: block;\n            font-weight: bold;\n            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);\n            transition: all 0.3s ease;\n        }\n\n        .btn-calificar:hover {\n            transform: translateY(-3px);\n            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);\n        }\n\n        .resultado-final {\n            display: none;\n            margin-top: 40px;\n        }\n\n        .resultado-final.show {\n            display: block;\n            animation: slideDown 0.6s ease;\n        }\n\n        .resultado-contenido {\n            background: linear-gradient(135deg, #fff, #f8f9fa);\n            border: 4px solid #28a745;\n            border-radius: 20px;\n            padding: 50px;\n            text-align: center;\n            box-shadow: 0 15px 50px rgba(40, 167, 69, 0.3);\n        }\n\n        .resultado-contenido h3 {\n            color: #28a745;\n            font-size: 2.5em;\n            margin-bottom: 30px;\n            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .nota-display {\n            margin: 30px 0;\n            padding: 30px;\n            background: white;\n            border-radius: 15px;\n            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);\n        }\n\n        .nota-label {\n            display: block;\n            color: #666;\n            font-size: 1.3em;\n            margin-bottom: 15px;\n        }\n\n        .nota-valor {\n            font-size: 5em;\n            font-weight: bold;\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-clip: text;\n        }\n\n        .nota-total {\n            font-size: 2em;\n            color: #666;\n        }\n\n        .mensaje-motivacional {\n            background: linear-gradient(135deg, #fff3cd 0%, #fff9e6 100%);\n            border: 2px solid #ffc107;\n            border-radius: 15px;\n            padding: 30px;\n            margin: 30px 0;\n            color: #2c3e50;\n            font-size: 1.3em;\n            line-height: 1.8;\n            font-style: italic;\n            font-weight: 500;\n            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.2);\n        }\n\n        .btn-reintentar {\n            background: linear-gradient(135deg, #ff6b6b, #ee5a6f);\n            color: white;\n            border: none;\n            padding: 15px 40px;\n            font-size: 1.2em;\n            border-radius: 50px;\n            cursor: pointer;\n            margin-top: 20px;\n            font-weight: bold;\n            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);\n            transition: all 0.3s ease;\n        }\n\n        .btn-reintentar:hover {\n            transform: translateY(-3px);\n            box-shadow: 0 12px 35px rgba(255, 107, 107, 0.6);\n        }\n        \n        @media (max-width: 768px) {\n            .contenido-container {\n                padding: 30px 20px;\n            }\n            \n            .titulo-principal {\n                font-size: 2em;\n            }\n            \n            table {\n                font-size: 0.9em;\n            }\n            \n            th, td {\n                padding: 10px 5px;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"contenido-container\"&gt;\n&lt;h1 class=\"titulo-principal\"&gt;🔍 Elementos y Propiedades&lt;/h1&gt;\n&lt;p class=\"subtitulo\"&gt;Conociendo las partes de los cuerpos geométricos&lt;/p&gt;\n&lt;div class=\"introduccion\"&gt;\n&lt;p&gt;Cada cuerpo geométrico está formado por diferentes elementos que lo hacen único. Conocer estos elementos nos permite describirlos con precisión y entender mejor sus propiedades. Los tres elementos principales son: caras, vértices y aristas.&lt;/p&gt;\n&lt;/div&gt;\n&lt;h2 class=\"seccion-titulo\"&gt;📚 Conceptos Fundamentales&lt;/h2&gt;\n&lt;div class=\"elemento-card caras\"&gt;\n&lt;div class=\"elemento-header\"&gt;\n&lt;div class=\"elemento-icono\"&gt;📄&lt;/div&gt;\n&lt;div class=\"elemento-info\"&gt;\n&lt;h3&gt;CARAS&lt;/h3&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p class=\"elemento-definicion\"&gt;Las &lt;strong&gt;caras&lt;/strong&gt; son las superficies planas que forman el cuerpo geométrico. En los poliedros, todas las caras son polígonos (cuadrados, rectángulos, triángulos). En los cuerpos redondos, pueden ser curvas o circulares.&lt;/p&gt;\n&lt;div class=\"ejemplo-simple\"&gt;💡 Ejemplo: Un cubo tiene 6 caras cuadradas. Una lata (cilindro) tiene 3 caras: 2 circulares y 1 curva.&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"elemento-card vertices\"&gt;\n&lt;div class=\"elemento-header\"&gt;\n&lt;div class=\"elemento-icono\"&gt;📍&lt;/div&gt;\n&lt;div class=\"elemento-info\"&gt;\n&lt;h3&gt;VÉRTICES&lt;/h3&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p class=\"elemento-definicion\"&gt;Los &lt;strong&gt;vértices&lt;/strong&gt; son los puntos donde se encuentran tres o más aristas. Son las \"esquinas\" del cuerpo geométrico. No todos los cuerpos tienen vértices (por ejemplo, la esfera no tiene ninguno).&lt;/p&gt;\n&lt;div class=\"ejemplo-simple\"&gt;💡 Ejemplo: Un cubo tiene 8 vértices (8 esquinas). Un cono tiene 1 vértice en su punta.&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"elemento-card aristas\"&gt;\n&lt;div class=\"elemento-header\"&gt;\n&lt;div class=\"elemento-icono\"&gt;📏&lt;/div&gt;\n&lt;div class=\"elemento-info\"&gt;\n&lt;h3&gt;ARISTAS&lt;/h3&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p class=\"elemento-definicion\"&gt;Las &lt;strong&gt;aristas&lt;/strong&gt; son las líneas donde se unen dos caras. Son los \"bordes\" del cuerpo geométrico. En los poliedros son segmentos rectos, mientras que en algunos cuerpos redondos pueden ser curvas.&lt;/p&gt;\n&lt;div class=\"ejemplo-simple\"&gt;💡 Ejemplo: Un cubo tiene 12 aristas. Un cilindro tiene 2 aristas circulares en sus bases.&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"tabla-resumen\"&gt;\n&lt;h3&gt;📊 Tabla Resumen de Elementos&lt;/h3&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Cuerpo Geométrico&lt;/th&gt;\n&lt;th&gt;Caras&lt;/th&gt;\n&lt;th&gt;Vértices&lt;/th&gt;\n&lt;th&gt;Aristas&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;🧊 Cubo&lt;/td&gt;\n&lt;td&gt;6&lt;/td&gt;\n&lt;td&gt;8&lt;/td&gt;\n&lt;td&gt;12&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;📦 Prisma Rectangular&lt;/td&gt;\n&lt;td&gt;6&lt;/td&gt;\n&lt;td&gt;8&lt;/td&gt;\n&lt;td&gt;12&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;🔺 Pirámide Base Cuadrada&lt;/td&gt;\n&lt;td&gt;5&lt;/td&gt;\n&lt;td&gt;5&lt;/td&gt;\n&lt;td&gt;8&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;⚪ Esfera&lt;/td&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;🥫 Cilindro&lt;/td&gt;\n&lt;td&gt;3&lt;/td&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;td&gt;2&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td class=\"cuerpo-nombre-col\"&gt;🍦 Cono&lt;/td&gt;\n&lt;td&gt;2&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;/div&gt;\n&lt;div class=\"actividades-intro\"&gt;\n&lt;div class=\"actividades-titulo\"&gt;&lt;span class=\"icono-actividades\"&gt;🎯&lt;/span&gt;\n&lt;h2&gt;¡Hora de Practicar!&lt;/h2&gt;\n&lt;/div&gt;\n&lt;p class=\"actividades-descripcion\"&gt;Ahora que conoces los elementos de los cuerpos geométricos, es momento de poner en práctica lo aprendido. Completa las siguientes actividades interactivas. &lt;strong&gt;Cada una viene con su retroalimentación personalizada&lt;/strong&gt; para ayudarte a entender mejor los conceptos. ¡No te preocupes si te equivocas, aprender es un proceso! 🌟&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"actividades-container\"&gt;\n&lt;div class=\"actividad-box\"&gt;\n&lt;div class=\"actividad-header\"&gt;\n&lt;h3&gt;🎲 Actividad 1: Agrupa los Cuerpos Geométricos&lt;/h3&gt;\n&lt;p&gt;Clasifica correctamente cada figura según sus características&lt;/p&gt;\n&lt;/div&gt;\n&lt;iframe width=\"1920\" height=\"1440\" style=\"border: none; border-radius: 10px;\" src=\"{{context_path}}/20251112011849231ZK9/agrupar.html\"&gt;&lt;/iframe&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"actividad-box\"&gt;\n&lt;div class=\"actividad-header\"&gt;\n&lt;h3&gt;✍️ Actividad 2: Completa los Elementos&lt;/h3&gt;\n&lt;p&gt;Identifica y cuenta caras, vértices y aristas de cada cuerpo&lt;/p&gt;\n&lt;/div&gt;\n&lt;iframe width=\"100%\" height=\"600\" style=\"border: none; border-radius: 10px;\" src=\"{{context_path}}/20251112011849231ZK9/completa.html\"&gt;&lt;/iframe&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"evaluacion-section\"&gt;\n&lt;div class=\"evaluacion-header\"&gt;&lt;span class=\"icono-evaluacion\"&gt;📝&lt;/span&gt;\n&lt;h2&gt;Evaluación Final&lt;/h2&gt;\n&lt;/div&gt;\n&lt;p class=\"evaluacion-descripcion\"&gt;¡Excelente trabajo hasta aquí! Ahora es momento de demostrar todo lo que has aprendido. Responde estas 10 preguntas con calma y confianza. ¡Tú puedes! 💪&lt;/p&gt;\n&lt;!-- Pregunta 1 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;1&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;¿Cuántas caras tiene un cubo?&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p1\" value=\"a\" /&gt; &lt;span&gt;4 caras&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p1\" value=\"b\" /&gt; &lt;span&gt;6 caras&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p1\" value=\"c\" /&gt; &lt;span&gt;8 caras&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 2 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;2&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;Los vértices son los puntos donde se encuentran tres o más aristas.&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p2\" value=\"v\" /&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p2\" value=\"f\" /&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 3 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;3&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;¿Cuál de estos cuerpos geométricos NO tiene vértices?&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p3\" value=\"a\" /&gt; &lt;span&gt;🧊 Cubo&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p3\" value=\"b\" /&gt; &lt;span&gt;⚪ Esfera&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p3\" value=\"c\" /&gt; &lt;span&gt;🔺 Pirámide&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 4 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;4&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;Las aristas son las superficies planas que forman el cuerpo geométrico.&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p4\" value=\"v\" /&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p4\" value=\"f\" /&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 5 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;5&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;¿Cuántos vértices tiene una pirámide de base cuadrada?&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p5\" value=\"a\" /&gt; &lt;span&gt;4 vértices&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p5\" value=\"b\" /&gt; &lt;span&gt;5 vértices&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p5\" value=\"c\" /&gt; &lt;span&gt;8 vértices&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 6 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;6&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;Un cilindro tiene 3 caras: 2 circulares y 1 curva.&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p6\" value=\"v\" /&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p6\" value=\"f\" /&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 7 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;7&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;¿Cuántas aristas tiene un cubo?&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p7\" value=\"a\" /&gt; &lt;span&gt;8 aristas&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p7\" value=\"b\" /&gt; &lt;span&gt;12 aristas&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p7\" value=\"c\" /&gt; &lt;span&gt;6 aristas&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 8 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;8&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;Un cono tiene 1 vértice en su punta.&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p8\" value=\"v\" /&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p8\" value=\"f\" /&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 9 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;9&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;¿Qué elementos tiene una esfera?&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p9\" value=\"a\" /&gt; &lt;span&gt;1 cara curva&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p9\" value=\"b\" /&gt; &lt;span&gt;No tiene caras, vértices ni aristas&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p9\" value=\"c\" /&gt; &lt;span&gt;Infinitos vértices&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;!-- Pregunta 10 --&gt;\n&lt;div class=\"pregunta-card\"&gt;\n&lt;div class=\"pregunta-numero\"&gt;10&lt;/div&gt;\n&lt;div class=\"pregunta-contenido\"&gt;\n&lt;p class=\"pregunta-texto\"&gt;Las caras de un poliedro siempre son polígonos (figuras planas).&lt;/p&gt;\n&lt;div class=\"opciones\"&gt;&lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p10\" value=\"v\" /&gt; &lt;span&gt;✓ Verdadero&lt;/span&gt; &lt;/label&gt; &lt;label class=\"opcion\"&gt; &lt;input type=\"radio\" name=\"p10\" value=\"f\" /&gt; &lt;span&gt;✗ Falso&lt;/span&gt; &lt;/label&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;button class=\"btn-calificar\" onclick=\"calificarEvaluacion()\"&gt; ✨ Calificar Evaluación ✨ &lt;/button&gt;\n&lt;div class=\"resultado-final\" id=\"resultadoFinal\"&gt;\n&lt;div class=\"resultado-contenido\"&gt;\n&lt;h3&gt;🎉 ¡Evaluación Completada! 🎉&lt;/h3&gt;\n&lt;div class=\"nota-display\"&gt;&lt;span class=\"nota-label\"&gt;Tu calificación:&lt;/span&gt; &lt;span class=\"nota-valor\" id=\"notaValor\"&gt;0&lt;/span&gt; &lt;span class=\"nota-total\"&gt;/ 10&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"mensaje-motivacional\" id=\"mensajeMotivacional\"&gt;&lt;/div&gt;\n&lt;button class=\"btn-reintentar\" onclick=\"reiniciarEvaluacion()\"&gt; 🔄 Intentar de Nuevo &lt;/button&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;\n&lt;script&gt;\n        // Respuestas correctas\n        const respuestasCorrectas = {\n            p1: 'b',  // 6 caras\n            p2: 'v',  // Verdadero\n            p3: 'b',  // Esfera\n            p4: 'f',  // Falso (eso son las caras, no las aristas)\n            p5: 'b',  // 5 vértices\n            p6: 'v',  // Verdadero\n            p7: 'b',  // 12 aristas\n            p8: 'v',  // Verdadero\n            p9: 'b',  // No tiene caras, vértices ni aristas\n            p10: 'v'  // Verdadero\n        };\n\n        function calificarEvaluacion() {\n            let correctas = 0;\n            let totalPreguntas = 10;\n            \n            // Verificar cada respuesta\n            for (let i = 1; i &lt;= totalPreguntas; i++) {\n                const pregunta = `p${i}`;\n                const respuestaSeleccionada = document.querySelector(`input[name=\"${pregunta}\"]:checked`);\n                const tarjetaPregunta = document.querySelectorAll('.pregunta-card')[i-1];\n                \n                if (respuestaSeleccionada) {\n                    if (respuestaSeleccionada.value === respuestasCorrectas[pregunta]) {\n                        correctas++;\n                        tarjetaPregunta.classList.add('correcta');\n                        tarjetaPregunta.classList.remove('incorrecta');\n                    } else {\n                        tarjetaPregunta.classList.add('incorrecta');\n                        tarjetaPregunta.classList.remove('correcta');\n                    }\n                }\n            }\n\n            // Mostrar resultado\n            const nota = correctas;\n            document.getElementById('notaValor').textContent = nota;\n            \n            // Mensaje motivacional según la nota\n            let mensaje = '';\n            if (nota === 10) {\n                mensaje = '¡PERFECTO! 🌟 Eres un maestro de los cuerpos geométricos. Tu esfuerzo y dedicación son admirables. ¡Sigue brillando así!';\n            } else if (nota &gt;= 8) {\n                mensaje = '¡EXCELENTE! 🎯 Dominas muy bien el tema. Has demostrado gran comprensión de los conceptos. ¡Estás en el camino correcto!';\n            } else if (nota &gt;= 6) {\n                mensaje = '¡MUY BIEN! 👏 Vas por buen camino. Has aprendido mucho y con un poco más de práctica serás experto. ¡No te rindas!';\n            } else if (nota &gt;= 4) {\n                mensaje = '¡BUEN INTENTO! 💪 Estás aprendiendo paso a paso. Revisa los conceptos y vuelve a intentarlo. Cada error es una oportunidad para crecer. ¡Tú puedes!';\n            } else {\n                mensaje = '¡SIGUE ADELANTE! 🌱 El aprendizaje es un proceso y cada intento te acerca más al éxito. Repasa los conceptos con calma y vuelve a intentarlo. ¡Confío en ti!';\n            }\n            \n            document.getElementById('mensajeMotivacional').textContent = mensaje;\n            document.getElementById('resultadoFinal').classList.add('show');\n            \n            // Scroll suave al resultado\n            document.getElementById('resultadoFinal').scrollIntoView({ behavior: 'smooth', block: 'center' });\n        }\n\n        function reiniciarEvaluacion() {\n            // Limpiar todas las selecciones\n            const radios = document.querySelectorAll('input[type=\"radio\"]');\n            radios.forEach(radio =&gt; radio.checked = false);\n            \n            // Quitar clases de correcto/incorrecto\n            const tarjetas = document.querySelectorAll('.pregunta-card');\n            tarjetas.forEach(tarjeta =&gt; {\n                tarjeta.classList.remove('correcta', 'incorrecta');\n            });\n            \n            // Ocultar resultado\n            document.getElementById('resultadoFinal').classList.remove('show');\n            \n            // Scroll al inicio de la evaluación\n            document.querySelector('.evaluacion-section').scrollIntoView({ behavior: 'smooth' });\n        }\n    &lt;/script&gt;\n&lt;/p&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203HYVSKL</odePageId><odeParentPageId>20251112075203AWLOCP</odeParentPageId><pageName>Créditos</pageName><odeNavStructureOrder>5</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Créditos</value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203HYVSKL</odePageId><odeBlockId>20251112075203YRNXYE</odeBlockId><blockName>Texto</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203HYVSKL</odePageId><odeBlockId>20251112075203YRNXYE</odeBlockId><odeIdeviceId>20251112021028245PEH</odeIdeviceId><odeIdeviceTypeName>text</odeIdeviceTypeName><htmlView>&lt;div class="exe-text-template"&gt;&lt;div class="textIdeviceContent"&gt;
+            &lt;div class="exe-text-activity"&gt;
+                &lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+&lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .creditos-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .titulo-pagina {
+            text-align: center;
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .titulo-pagina::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+        
+        .icono-creditos {
+            text-align: center;
+            font-size: 5em;
+            margin: 30px 0;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .credito-item {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 25px 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 6px solid #667eea;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .credito-item:hover {
+            transform: translateX(10px);
+        }
+        
+        .credito-label {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .credito-texto {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+        
+        .descripcion-box {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .descripcion-box .credito-label {
+            color: #856404;
+        }
+        
+        .descripcion-box .credito-texto {
+            color: #533f03;
+            text-align: justify;
+        }
+        
+        .autor-destacado {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+        
+        .autor-destacado .credito-label {
+            color: white;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+        
+        .autor-destacado .credito-texto {
+            color: white;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+        
+        .decoracion-geometrica {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .forma {
+            width: 60px;
+            height: 60px;
+            animation: rotate 4s linear infinite;
+        }
+        
+        .forma:nth-child(1) { animation-delay: 0s; }
+        .forma:nth-child(2) { animation-delay: 1s; }
+        .forma:nth-child(3) { animation-delay: 2s; }
+        .forma:nth-child(4) { animation-delay: 3s; }
+        
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .cuadrado {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 10px;
+        }
+        
+        .circulo {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            border-radius: 50%;
+        }
+        
+        .triangulo {
+            width: 0;
+            height: 0;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+            border-bottom: 60px solid #4facfe;
+        }
+        
+        .rombo {
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+            transform: rotate(45deg);
+        }
+        
+        .footer-info {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            color: #7f8c8d;
+            font-size: 0.95em;
+        }
+        
+        @media (max-width: 768px) {
+            .creditos-container {
+                padding: 30px 20px;
+            }
+            
+            .titulo-pagina {
+                font-size: 2em;
+            }
+            
+            .credito-item {
+                padding: 20px;
+            }
+            
+            .forma {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    &lt;/style&gt;
+&lt;div class="creditos-container"&gt;
+&lt;h1 class="titulo-pagina"&gt;📋 Créditos&lt;/h1&gt;
+&lt;div class="icono-creditos"&gt;✨&lt;/div&gt;
+&lt;div class="credito-item"&gt;&lt;span class="credito-label"&gt;Nombre del recurso:&lt;/span&gt; &lt;span class="credito-texto"&gt;Explorando los Cuerpos Geométricos&lt;/span&gt;&lt;/div&gt;
+&lt;div class="credito-item"&gt;&lt;span class="credito-label"&gt;Dirigido a:&lt;/span&gt; &lt;span class="credito-texto"&gt;Estudiantes de 13 a 15 años&lt;/span&gt;&lt;/div&gt;
+&lt;div class="descripcion-box"&gt;&lt;span class="credito-label"&gt;Descripción:&lt;/span&gt;
+&lt;p class="credito-texto"&gt;Recurso educativo interactivo diseñado para que los estudiantes reconozcan, identifiquen y diferencien los cuerpos geométricos tridimensionales presentes en su entorno cotidiano. A través de actividades lúdicas y visuales, los estudiantes aprenderán las características, elementos y propiedades de cilindros, esferas, conos, cubos, pirámides y prismas, desarrollando el pensamiento espacial y las habilidades de observación geométrica de manera divertida y significativa.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="autor-destacado"&gt;&lt;span class="credito-label"&gt;Elaborado por:&lt;/span&gt;
+&lt;div class="credito-texto"&gt;Ronaldo Lenin Piedra Vega&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="credito-item"&gt;&lt;span class="credito-label"&gt;Institución Educativa:&lt;/span&gt; &lt;span class="credito-texto"&gt;Estudiante de la carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;br&gt;Universidad Nacional de Loja&lt;/span&gt;&lt;/div&gt;
+&lt;div class="credito-item"&gt;&lt;span class="credito-label"&gt;Asesor académico:&lt;/span&gt; &lt;span class="credito-texto"&gt;Lic. Marlon Alexander Maldonado González, Mg. Sc.&lt;/span&gt;&lt;/div&gt;
+&lt;div class="credito-item"&gt;&lt;span class="credito-label"&gt;Fecha de elaboración:&lt;/span&gt; &lt;span class="credito-texto"&gt;Noviembre 2025&lt;/span&gt;&lt;/div&gt;
+&lt;div class="decoracion-geometrica"&gt;
+&lt;div class="forma cuadrado"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma circulo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma triangulo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;div class="forma rombo"&gt;&lt;br&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="footer-info"&gt;
+&lt;p&gt;Universidad Nacional de Loja - 2025&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p class="clearfix"&gt;&lt;/p&gt;&lt;/div&gt;
+            &lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</htmlView><jsonProperties>{"ideviceId":"20251112021028245PEH","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"&lt;p&gt;&lt;br /&gt;&lt;/p&gt;\n&lt;style&gt;\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);\n            min-height: 100vh;\n            padding: 40px 20px;\n        }\n        \n        .creditos-container {\n            max-width: 900px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 20px;\n            padding: 50px;\n            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);\n            animation: fadeIn 1s ease-in;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n        \n        .titulo-pagina {\n            text-align: center;\n            font-size: 2.5em;\n            color: #2c3e50;\n            margin-bottom: 40px;\n            position: relative;\n            padding-bottom: 20px;\n        }\n        \n        .titulo-pagina::after {\n            content: '';\n            position: absolute;\n            bottom: 0;\n            left: 50%;\n            transform: translateX(-50%);\n            width: 100px;\n            height: 4px;\n            background: linear-gradient(90deg, #667eea, #764ba2);\n            border-radius: 2px;\n        }\n        \n        .icono-creditos {\n            text-align: center;\n            font-size: 5em;\n            margin: 30px 0;\n            animation: pulse 2s infinite;\n        }\n        \n        @keyframes pulse {\n            0%, 100% {\n                transform: scale(1);\n            }\n            50% {\n                transform: scale(1.1);\n            }\n        }\n        \n        .credito-item {\n            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);\n            padding: 25px 30px;\n            border-radius: 15px;\n            margin: 20px 0;\n            border-left: 6px solid #667eea;\n            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);\n            transition: transform 0.3s ease;\n        }\n        \n        .credito-item:hover {\n            transform: translateX(10px);\n        }\n        \n        .credito-label {\n            font-weight: bold;\n            color: #667eea;\n            font-size: 1.2em;\n            margin-bottom: 10px;\n            display: block;\n        }\n        \n        .credito-texto {\n            color: #2c3e50;\n            font-size: 1.05em;\n            line-height: 1.6;\n        }\n        \n        .descripcion-box {\n            background: #fff3cd;\n            border-left: 6px solid #ffc107;\n            padding: 25px;\n            border-radius: 10px;\n            margin: 30px 0;\n        }\n        \n        .descripcion-box .credito-label {\n            color: #856404;\n        }\n        \n        .descripcion-box .credito-texto {\n            color: #533f03;\n            text-align: justify;\n        }\n        \n        .autor-destacado {\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            color: white;\n            text-align: center;\n            padding: 30px;\n            border-radius: 15px;\n            margin: 30px 0;\n            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);\n        }\n        \n        .autor-destacado .credito-label {\n            color: white;\n            font-size: 1.3em;\n            margin-bottom: 15px;\n        }\n        \n        .autor-destacado .credito-texto {\n            color: white;\n            font-size: 1.3em;\n            font-weight: 600;\n        }\n        \n        .decoracion-geometrica {\n            display: flex;\n            justify-content: space-around;\n            margin: 40px 0;\n            flex-wrap: wrap;\n            gap: 20px;\n        }\n        \n        .forma {\n            width: 60px;\n            height: 60px;\n            animation: rotate 4s linear infinite;\n        }\n        \n        .forma:nth-child(1) { animation-delay: 0s; }\n        .forma:nth-child(2) { animation-delay: 1s; }\n        .forma:nth-child(3) { animation-delay: 2s; }\n        .forma:nth-child(4) { animation-delay: 3s; }\n        \n        @keyframes rotate {\n            0% {\n                transform: rotate(0deg);\n            }\n            100% {\n                transform: rotate(360deg);\n            }\n        }\n        \n        .cuadrado {\n            background: linear-gradient(135deg, #667eea, #764ba2);\n            border-radius: 10px;\n        }\n        \n        .circulo {\n            background: linear-gradient(135deg, #f093fb, #f5576c);\n            border-radius: 50%;\n        }\n        \n        .triangulo {\n            width: 0;\n            height: 0;\n            border-left: 30px solid transparent;\n            border-right: 30px solid transparent;\n            border-bottom: 60px solid #4facfe;\n        }\n        \n        .rombo {\n            background: linear-gradient(135deg, #43e97b, #38f9d7);\n            transform: rotate(45deg);\n        }\n        \n        .footer-info {\n            text-align: center;\n            margin-top: 40px;\n            padding-top: 30px;\n            border-top: 2px solid #e0e0e0;\n            color: #7f8c8d;\n            font-size: 0.95em;\n        }\n        \n        @media (max-width: 768px) {\n            .creditos-container {\n                padding: 30px 20px;\n            }\n            \n            .titulo-pagina {\n                font-size: 2em;\n            }\n            \n            .credito-item {\n                padding: 20px;\n            }\n            \n            .forma {\n                width: 50px;\n                height: 50px;\n            }\n        }\n    &lt;/style&gt;\n&lt;div class=\"creditos-container\"&gt;\n&lt;h1 class=\"titulo-pagina\"&gt;📋 Créditos&lt;/h1&gt;\n&lt;div class=\"icono-creditos\"&gt;✨&lt;/div&gt;\n&lt;div class=\"credito-item\"&gt;&lt;span class=\"credito-label\"&gt;Nombre del recurso:&lt;/span&gt; &lt;span class=\"credito-texto\"&gt;Explorando los Cuerpos Geométricos&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"credito-item\"&gt;&lt;span class=\"credito-label\"&gt;Dirigido a:&lt;/span&gt; &lt;span class=\"credito-texto\"&gt;Estudiantes de 13 a 15 años&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"descripcion-box\"&gt;&lt;span class=\"credito-label\"&gt;Descripción:&lt;/span&gt;\n&lt;p class=\"credito-texto\"&gt;Recurso educativo interactivo diseñado para que los estudiantes reconozcan, identifiquen y diferencien los cuerpos geométricos tridimensionales presentes en su entorno cotidiano. A través de actividades lúdicas y visuales, los estudiantes aprenderán las características, elementos y propiedades de cilindros, esferas, conos, cubos, pirámides y prismas, desarrollando el pensamiento espacial y las habilidades de observación geométrica de manera divertida y significativa.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=\"autor-destacado\"&gt;&lt;span class=\"credito-label\"&gt;Elaborado por:&lt;/span&gt;\n&lt;div class=\"credito-texto\"&gt;Ronaldo Lenin Piedra Vega&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"credito-item\"&gt;&lt;span class=\"credito-label\"&gt;Institución Educativa:&lt;/span&gt; &lt;span class=\"credito-texto\"&gt;Estudiante de la carrera de Pedagogía de las Ciencias Experimentales - Informática&lt;br /&gt;Universidad Nacional de Loja&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"credito-item\"&gt;&lt;span class=\"credito-label\"&gt;Asesor académico:&lt;/span&gt; &lt;span class=\"credito-texto\"&gt;Lic. Marlon Alexander Maldonado González, Mg. Sc.&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"credito-item\"&gt;&lt;span class=\"credito-label\"&gt;Fecha de elaboración:&lt;/span&gt; &lt;span class=\"credito-texto\"&gt;Noviembre 2025&lt;/span&gt;&lt;/div&gt;\n&lt;div class=\"decoracion-geometrica\"&gt;\n&lt;div class=\"forma cuadrado\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma circulo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma triangulo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;div class=\"forma rombo\"&gt;&lt;br /&gt;&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"footer-info\"&gt;\n&lt;p&gt;Universidad Nacional de Loja - 2025&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}</jsonProperties><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure><odeNavStructure><odePageId>20251112075203DZYARE</odePageId><odeParentPageId>20251112075203HYVSKL</odeParentPageId><pageName>Descargar Fichero </pageName><odeNavStructureOrder>1</odeNavStructureOrder><odeNavStructureProperties><odeNavStructureProperty><key>titleNode</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>titleHtml</key><value/></odeNavStructureProperty><odeNavStructureProperty><key>editableInPage</key><value>false</value></odeNavStructureProperty><odeNavStructureProperty><key>titlePage</key><value>Descargar Fichero </value></odeNavStructureProperty><odeNavStructureProperty><key>visibility</key><value>true</value></odeNavStructureProperty><odeNavStructureProperty><key>description</key><value/></odeNavStructureProperty></odeNavStructureProperties><odePagStructures><odePagStructure><odePageId>20251112075203DZYARE</odePageId><odeBlockId>20251112075203EGMBBD</odeBlockId><blockName>Descargar el archivo fuente</blockName><iconName/><odePagStructureOrder>1</odePagStructureOrder><odePagStructureProperties><odePagStructureProperty><key>visibility</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>teacherOnly</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>allowToggle</key><value>true</value></odePagStructureProperty><odePagStructureProperty><key>minimized</key><value>false</value></odePagStructureProperty><odePagStructureProperty><key>identifier</key><value/></odePagStructureProperty><odePagStructureProperty><key>cssClass</key><value/></odePagStructureProperty></odePagStructureProperties><odeComponents><odeComponent><odePageId>20251112075203DZYARE</odePageId><odeBlockId>20251112075203EGMBBD</odeBlockId><odeIdeviceId>2025111202140502355L</odeIdeviceId><odeIdeviceTypeName>download-source-file</odeIdeviceTypeName><htmlView>&lt;div class="exe-download-package-instructions"&gt;&lt;table class="exe-table exe-package-info"&gt;&lt;caption&gt;Información general sobre este recurso educativo&lt;/caption&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Título&lt;/th&gt;
+&lt;td&gt;Explorando los Cuerpos Geométricos&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Descripción&lt;/th&gt;
+&lt;td&gt;Recurso educativo interactivo diseñado para que los estudiantes reconozcan, identifiquen y diferencien los cuerpos geométricos tridimensionales presentes en su entorno cotidiano. A través de actividades lúdicas y visuales, los estudiantes aprenderán las características, elementos y propiedades de cilindros, esferas, conos, cubos, pirámides y prismas, desarrollando el pensamiento espacial y las habilidades de observación geométrica de manera divertida y significativa.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Autoría&lt;/th&gt;
+&lt;td&gt;Ronaldo Lenin Piedra Vega&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Licencia&lt;/th&gt;
+&lt;td&gt;free software license GPL&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p style="text-align: center;"&gt;Este contenido fue creado con &lt;a href="http://exelearning.net/"&gt;eXeLearning&lt;/a&gt;, el editor libre y de fuente abierta diseñado para crear recursos educativos.&lt;/p&gt;&lt;/div&gt;&lt;p class="exe-download-package-link"&gt;&lt;a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;"&gt;Descargar el archivo .elpx&lt;/a&gt;&lt;/p&gt;</htmlView><jsonProperties/><odeComponentsOrder>1</odeComponentsOrder><odeComponentsProperties><odeComponentsProperty><key>visibility</key><value>true</value></odeComponentsProperty><odeComponentsProperty><key>teacherOnly</key><value>false</value></odeComponentsProperty><odeComponentsProperty><key>identifier</key><value/></odeComponentsProperty><odeComponentsProperty><key>cssClass</key><value/></odeComponentsProperty></odeComponentsProperties></odeComponent></odeComponents></odePagStructure></odePagStructures></odeNavStructure></odeNavStructures></ode>
